@@ -566,6 +566,8 @@
 #activate-warranty .ew-activation-review{max-width:960px;margin:48px auto 0}
 #activate-warranty .ew-activation-review-note{max-width:740px;margin:0 auto 28px;padding:16px 20px;border:1px solid #d6e3f8;border-radius:12px;background:#eaf1fb;color:#5b718d;text-align:center;font-size:15px;line-height:1.6}
 #activate-warranty .ew-activation-state-visual{padding:20px 14px;border-radius:20px;background:linear-gradient(140deg,#edf6ff,#c6e1fa)}
+#activate-warranty .ew-activation-states{grid-template-columns:minmax(0,354px);justify-content:center}
+#activate-warranty .ew-activation-visual .ew-activation-status-phone{width:min(100%,154px);filter:drop-shadow(0 10px 10px #15548a26)}
 @media(max-width:760px){
   #activate-warranty .ew-activation-steps{gap:36px;margin-top:32px}
   #activate-warranty .ew-activation-row{grid-template-columns:1fr;gap:18px}
@@ -812,6 +814,17 @@
         <span class="ew-activation-phone"><span class="ew-activation-phone-display"><img src="assets/activation-complete.jpg" alt="Thông tin sản phẩm đã đăng ký thành công" width="1284" height="2778" loading="lazy"><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
       </div>
     </li>
+    <li class="ew-activation-row">
+      <div class="ew-activation-copy">
+        <span class="ew-activation-step-label">Bước 04</span>
+        <h3>Yêu cầu đã được <em>phê duyệt</em></h3>
+        <p>Sản phẩm đã được đăng ký thành công. Bạn có thể kiểm tra thông tin bảo hành trên ứng dụng My Panasonic+.</p>
+      </div>
+      <div class="ew-activation-gallery ew-activation-visual">
+        <span class="ew-activation-status-phone"><img src="assets/activation-approved-notice.png" alt="Thông báo sản phẩm đã được đăng ký thành công" width="1024" height="1536" loading="lazy"></span>
+        <span class="ew-activation-status-phone"><img src="assets/activation-approved-status.png" alt="Sản phẩm đã được duyệt trong danh sách bảo hành đã đăng ký" width="1024" height="1536" loading="lazy"></span>
+      </div>
+    </li>
   </ol>
   <div class="ew-activation-review" id="activation-review">
     <p class="ew-activation-review-note"><strong>Lưu ý:</strong> Đối với các yêu cầu cần xét duyệt, thời gian chờ phê duyệt sau khi đăng ký là 1–2 ngày.</p>
@@ -821,13 +834,6 @@
         <div class="ew-activation-gallery ew-activation-state-visual">
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-notice.png" alt="Thông báo đăng ký bảo hành đang được xét duyệt" width="1024" height="1536" loading="lazy"></span>
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-status.png" alt="Thông tin sản phẩm có trạng thái bảo hành Pending" width="1024" height="1536" loading="lazy"></span>
-        </div>
-      </article>
-      <article>
-        <h3>Yêu cầu đã được phê duyệt</h3>
-        <div class="ew-activation-gallery ew-activation-state-visual">
-          <span class="ew-activation-status-phone"><img src="assets/activation-approved-notice.png" alt="Thông báo sản phẩm đã được đăng ký thành công" width="1024" height="1536" loading="lazy"></span>
-          <span class="ew-activation-status-phone"><img src="assets/activation-approved-status.png" alt="Sản phẩm đã được duyệt trong danh sách bảo hành đã đăng ký" width="1024" height="1536" loading="lazy"></span>
         </div>
       </article>
     </div>
