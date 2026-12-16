@@ -510,10 +510,13 @@
 .ew-register-copy{display:grid;max-width:720px;min-height:110px;margin:0 auto;align-items:start;text-align:center}
 .ew-register-step-copy{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;transition:opacity 260ms ease,transform 500ms cubic-bezier(.2,.7,.2,1),visibility 0s linear 500ms}
 .ew-register-step-copy.is-active{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;transition:opacity 440ms ease 100ms,transform 600ms cubic-bezier(.2,.7,.2,1),visibility 0s}
-.ew-register-step-label{display:block;margin-bottom:8px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#0077df;text-transform:uppercase}
+.ew-register-step-label{display:block;margin-bottom:8px;font-size:15px;font-weight:700;letter-spacing:.12em;color:#0077df;text-transform:uppercase}
 .ew-register-step-copy h3{margin:0 0 10px;color:#101f43;font-size:clamp(21px,2.4vw,28px);line-height:1.25;letter-spacing:-.45px;font-weight:700;text-wrap:balance}
 .ew-register-step-copy p{max-width:620px;margin:0 auto;color:#737d8c;font-size:15px;line-height:1.7;text-wrap:pretty}
-.ew-register-carousel .ew-step-stores{margin:12px auto 20px;gap:8px}
+.ew-register-carousel .ew-register-download{width:min(216px,100%);margin:12px auto 20px}
+.ew-register-download .ew-download-link:focus-visible{outline:2px solid #1685ef;outline-offset:1px}
+.ew-register-download .ew-download-link--ios{top:26.9%;height:20.6%}
+.ew-register-download .ew-download-link--android{top:50.3%;height:21.2%}
 .ew-register-stage{--phone-w:clamp(210px,24vw,270px);--phone-shift:clamp(176px,25vw,270px);position:relative;isolation:isolate;perspective:1200px;width:100%;height:clamp(360px,42vw,475px);overflow:hidden;touch-action:pan-y;mask-image:linear-gradient(to bottom,#000 0%,#000 62%,rgba(0,0,0,.82) 76%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 62%,rgba(0,0,0,.82) 76%,transparent 100%)}
 .ew-register-phone{position:absolute;top:12px;left:50%;width:var(--phone-w);margin:0;padding:0;border:0;border-radius:24px;background:transparent;cursor:pointer;transform-origin:50% 15%;transform-style:preserve-3d;backface-visibility:hidden;will-change:transform,opacity;transition:transform 720ms cubic-bezier(.22,.75,.22,1),opacity 640ms ease;filter:drop-shadow(0 12px 24px rgba(20,34,60,.12));-webkit-tap-highlight-color:transparent}
 .ew-register-phone[data-slot="center"]{z-index:3;transform:translate3d(-50%,0,0) rotateY(0) scale(1);opacity:1;cursor:zoom-in}
@@ -588,7 +591,14 @@
         <p>Sản phẩm được lưu vào tài khoản và tự động liên kết với thông tin bảo hành hợp lệ.</p>
       </div>
   </div>
-  <div class="ew-step-stores"><a class="ew-store-badge" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"><svg viewBox="0 0 24 28" fill="currentColor" aria-hidden="true"><path d="M16 5c1-1 2-3 2-5-2 0-4 1-5 3-1 1-2 3-1 4 1 0 3-1 4-2ZM20 15c0-3 2-5 3-5-2-3-4-4-6-4-2 0-4 2-5 2s-3-2-5-2c-4 0-7 4-7 8 0 5 4 13 7 13 2 0 3-1 5-1s3 1 5 1c3 0 6-5 7-8-2-1-4-2-4-4Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="ew-store-badge" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M2 1v26l13-13Z" fill="#3bccff"/><path d="m2 1 16 9-3 4Z" fill="#38d982"/><path d="m2 27 16-9-3-4Z" fill="#ff4e63"/><path d="m15 14 3-4 6 4-6 4Z" fill="#ffd44b"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a></div>
+  <div class="ew-download ew-register-download" role="group" aria-label="Tải ứng dụng My Panasonic+">
+  <div class="ew-download-art">
+    <img src="assets/29-17-2.png" alt="My Panasonic+, ứng dụng chính hãng từ Panasonic" width="3134" height="705" loading="lazy">
+    <a class="ew-download-link ew-download-link--qr" href="https://mypanasonic.org/46kzoRT?r=qr" target="_blank" rel="noopener" aria-label="Mở trang tải My Panasonic+"></a>
+    <a class="ew-download-link ew-download-link--ios" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"></a>
+    <a class="ew-download-link ew-download-link--android" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"></a>
+  </div>
+  </div>
   <div class="ew-register-stage" aria-label="Màn hình hướng dẫn đăng ký sản phẩm">
       <button class="ew-register-phone" type="button" data-register-phone="0" data-slot="center" aria-label="Phóng to màn hình: Tải ứng dụng My Panasonic+"><span class="ew-step-phone"><img src="assets/step-download-cutout.png" alt="Màn hình tải My Panasonic+ trên App Store" width="1122" height="1402" loading="lazy"></span></button>
       <button class="ew-register-phone" type="button" data-register-phone="1" data-slot="right" aria-label="Xem bước 2: Tạo tài khoản / đăng nhập"><span class="ew-step-phone"><img src="assets/step-account-cutout.png" alt="Trang chủ My Panasonic+ sau khi đăng nhập" width="1122" height="1402" loading="lazy"></span></button>
