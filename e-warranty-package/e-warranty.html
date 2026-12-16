@@ -573,7 +573,9 @@
 #activate-warranty .ew-activation-review{max-width:960px;margin:48px auto 0}
 #activate-warranty .ew-activation-review-note{max-width:740px;margin:0 auto 28px;padding:16px 20px;border:1px solid #d6e3f8;border-radius:12px;background:#eaf1fb;color:#5b718d;text-align:center;font-size:15px;line-height:1.6}
 #activate-warranty .ew-activation-state-visual{padding:20px 14px;border-radius:20px;background:linear-gradient(140deg,#edf6ff,#c6e1fa)}
-#activate-warranty .ew-activation-states{grid-template-columns:minmax(0,354px);justify-content:center}
+#activate-warranty .ew-activation-states{grid-template-columns:minmax(0,1fr);width:calc((100% - clamp(32px,6vw,80px))/2);max-width:none;justify-content:center}
+#activate-warranty .ew-activation-states h3{font-size:clamp(23px,2.4vw,30px);line-height:1.3;letter-spacing:-.4px;font-weight:700;margin:0 0 16px}
+@media(max-width:760px){#activate-warranty .ew-activation-states{width:100%;max-width:450px}#activate-warranty .ew-activation-states h3{font-size:24px;margin-bottom:10px}}
 #activate-warranty .ew-activation-visual .ew-activation-status-phone{width:min(100%,154px);filter:drop-shadow(0 10px 10px #15548a26)}
 @media(max-width:760px){
   #activate-warranty .ew-activation-steps{gap:36px;margin-top:32px}
@@ -803,7 +805,7 @@
     <div class="ew-activation-states">
       <article>
         <h3>Yêu cầu đang chờ phê duyệt</h3>
-        <div class="ew-activation-gallery ew-activation-state-visual">
+        <div class="ew-activation-gallery ew-activation-visual">
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-notice.png" alt="Thông báo đăng ký bảo hành đang được xét duyệt" width="1024" height="1536" loading="lazy"></span>
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-status.png" alt="Thông tin sản phẩm có trạng thái bảo hành Pending" width="1024" height="1536" loading="lazy"></span>
         </div>
