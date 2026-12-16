@@ -541,6 +541,38 @@
 @media(prefers-reduced-motion:reduce){
   .ew-register-phone,.ew-register-step-copy,.ew-register-step-copy.is-active,.ew-register-dot span{transition:none}
 }
+
+/* Alternating instruction rows, scoped to the activation guide. */
+#activate-warranty .ew-activation-steps{display:grid;grid-template-columns:1fr;gap:44px;max-width:960px;margin:48px auto 0;text-align:left}
+#activate-warranty .ew-activation-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(32px,6vw,80px)}
+#activate-warranty .ew-activation-row:nth-child(even) .ew-activation-visual{grid-column:1;grid-row:1}
+#activate-warranty .ew-activation-row:nth-child(even) .ew-activation-copy{grid-column:2;grid-row:1}
+#activate-warranty .ew-activation-step-label{display:block;margin-bottom:12px;color:#0077df;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+#activate-warranty .ew-activation-copy h3{margin:0 0 16px;color:#101f43;font-size:clamp(23px,2.4vw,30px);line-height:1.3;letter-spacing:-.4px;text-wrap:balance}
+#activate-warranty .ew-activation-copy h3 em{color:#0077df;font-style:italic}
+#activate-warranty .ew-activation-copy p{max-width:unset;margin:0;color:#737d8c;font-size:15px;line-height:1.7}
+#activate-warranty .ew-activation-detail-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:10px 14px;border:1px solid #a6c9ec;border-radius:24px;color:#0057a5;font-size:13px;font-weight:600;line-height:1.4;background:#fff;text-decoration:none}
+#activate-warranty .ew-activation-detail-link:hover{background:#e4f1ff}
+#activate-warranty .ew-activation-visual{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));justify-content:center;align-items:center;width:100%;max-width:none;min-height:366px;gap:14px;margin:0;padding:22px;border-radius:24px;background:linear-gradient(140deg,#e3f2ff 0%,#badbfa 48%,#8bc2f2 100%);overflow:hidden}
+#activate-warranty .ew-activation-visual--single{grid-template-columns:minmax(0,174px)}
+#activate-warranty .ew-activation-visual .ew-activation-phone{width:min(100%,154px);filter:drop-shadow(0 10px 10px #15548a26)}
+#activate-warranty .ew-activation-highlight{position:relative;display:block;width:100%}
+#activate-warranty .ew-activation-highlight::after{content:"";position:absolute;z-index:3;border:2px solid #d71e28;border-radius:4px;box-shadow:0 0 0 1px #fff8;pointer-events:none}
+#activate-warranty .ew-activation-highlight--home::after{inset:55.3% 51.1% 34.7% 3.4%}
+#activate-warranty .ew-activation-highlight--menu::after{inset:18.4% 3.5% 70.1% 3.5%}
+#activate-warranty .ew-activation-review{max-width:960px;margin:48px auto 0}
+#activate-warranty .ew-activation-review-note{max-width:740px;margin:0 auto 28px;padding:16px 20px;border:1px solid #d6e3f8;border-radius:12px;background:#eaf1fb;color:#5b718d;text-align:center;font-size:15px;line-height:1.6}
+#activate-warranty .ew-activation-state-visual{padding:20px 14px;border-radius:20px;background:linear-gradient(140deg,#edf6ff,#c6e1fa)}
+@media(max-width:760px){
+  #activate-warranty .ew-activation-steps{gap:36px;margin-top:32px}
+  #activate-warranty .ew-activation-row{grid-template-columns:1fr;gap:18px}
+  #activate-warranty .ew-activation-row:nth-child(even) .ew-activation-copy{grid-column:1;grid-row:1}
+  #activate-warranty .ew-activation-row:nth-child(even) .ew-activation-visual{grid-column:1;grid-row:2}
+  #activate-warranty .ew-activation-visual{min-height:0;max-width:450px;padding:20px 16px;margin-inline:auto}
+  #activate-warranty .ew-activation-copy h3{font-size:24px;margin-bottom:10px}
+  #activate-warranty .ew-activation-review{margin-top:36px}
+}
+
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
@@ -731,18 +763,25 @@
   <h2 id="activate-warranty-title">Hướng dẫn <em>kích hoạt bảo hành điện tử</em></h2>
   <p class="ew-lead">Kích hoạt bảo hành điện tử để dễ dàng theo dõi thời hạn bảo hành, nhận thông báo trước khi hết hạn và chủ động sử dụng các dịch vụ chăm sóc sản phẩm chính hãng Panasonic.</p>
   <ol class="ew-activation-steps" role="list">
-    <li>
-      <span class="ew-activation-number" aria-hidden="true">1</span>
-      <div class="ew-activation-gallery">
-        <span class="ew-activation-phone"><span class="ew-activation-phone-display ew-activation-phone-display--gray"><img src="assets/activation-home.png" alt="Trang chủ ứng dụng My Panasonic+ có mục Đăng ký sản phẩm" width="1284" height="2778" loading="lazy"><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
-        <span class="ew-activation-phone"><span class="ew-activation-phone-display ew-activation-phone-display--gray"><img src="assets/activation-register.jpg" alt="Màn hình Đăng ký sản phẩm trong My Panasonic+" width="1284" height="2778" loading="lazy"><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
+    <li class="ew-activation-row">
+      <div class="ew-activation-copy">
+        <span class="ew-activation-step-label">Bước 01</span>
+        <h3>Vào tính năng <em>Đăng ký sản phẩm</em></h3>
+        <p>Tại Trang chủ, chọn <strong>Đăng ký sản phẩm</strong> để bắt đầu.</p>
       </div>
-      <h3>Bước 1</h3>
-      <p>Vào tính năng <strong>Đăng ký sản phẩm</strong></p>
+      <div class="ew-activation-gallery ew-activation-visual">
+        <span class="ew-activation-phone"><span class="ew-activation-phone-display ew-activation-phone-display--gray"><span class="ew-activation-highlight ew-activation-highlight--home"><img src="assets/activation-home.png" alt="Trang chủ ứng dụng My Panasonic+ có mục Đăng ký sản phẩm" width="1284" height="2778" loading="lazy"></span><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
+        <span class="ew-activation-phone"><span class="ew-activation-phone-display ew-activation-phone-display--gray"><span class="ew-activation-highlight ew-activation-highlight--menu"><img src="assets/activation-register.jpg" alt="Màn hình Đăng ký sản phẩm trong My Panasonic+" width="1284" height="2778" loading="lazy"></span><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
+      </div>
     </li>
-    <li>
-      <span class="ew-activation-number" aria-hidden="true">2</span>
-      <div class="ew-activation-gallery ew-activation-gallery--annotated">
+    <li class="ew-activation-row">
+      <div class="ew-activation-copy">
+        <span class="ew-activation-step-label">Bước 02</span>
+        <h3>Nhập <em>thông tin sản phẩm</em></h3>
+        <p>Nhập thông tin thiết bị theo hướng dẫn trên ứng dụng.</p>
+        <a class="ew-activation-detail-link" href="#connect">Xem hướng dẫn tìm Model Number &amp; Serial Number <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="ew-activation-gallery ew-activation-visual ew-activation-visual--single">
         <span class="ew-activation-phone">
           <span class="ew-activation-phone-display">
             <span class="ew-activation-product-screen">
@@ -752,18 +791,15 @@
             <span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span>
           </span>
         </span>
-        <span class="ew-activation-barcode"><img src="assets/activation-barcode.png" alt="Hộp máy sấy Panasonic với hai dòng mã vạch Model No. và Serial No. được viền đỏ" width="532" height="864" loading="lazy"></span>
-        <svg class="ew-activation-serial-arrow" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <line x1="57.8" y1="61" x2="42.3" y2="42.7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke"></line>
-          <polygon points="38.4,38.1 44.6,40.7 40,44.6" fill="currentColor"></polygon>
-        </svg>
       </div>
-      <h3>Bước 2</h3>
-      <p>Nhập thông tin thiết bị có trên hộp sản phẩm hoặc Phiếu Bảo Hành (Vị trí sẽ tuỳ thuộc vào product cat)</p>
     </li>
-    <li>
-      <span class="ew-activation-number" aria-hidden="true">3</span>
-      <div class="ew-activation-gallery">
+    <li class="ew-activation-row">
+      <div class="ew-activation-copy">
+        <span class="ew-activation-step-label">Bước 03</span>
+        <h3><em>Xác nhận</em> và đăng ký sản phẩm</h3>
+        <p>Điền thông tin chủ sở hữu, kiểm tra thông tin sản phẩm và bấm Đăng ký sản phẩm.</p>
+      </div>
+      <div class="ew-activation-gallery ew-activation-visual">
         <span class="ew-activation-phone">
           <span class="ew-activation-phone-display ew-activation-phone-display--confirm">
             <span class="ew-activation-confirm-screen"><img src="assets/activation-confirm.png" alt="Màn hình xác nhận thông tin, nút Đăng ký sản phẩm được viền đỏ" width="1024" height="1536" loading="lazy"></span>
@@ -772,28 +808,27 @@
         </span>
         <span class="ew-activation-phone"><span class="ew-activation-phone-display"><img src="assets/activation-complete.jpg" alt="Thông tin sản phẩm đã đăng ký thành công" width="1284" height="2778" loading="lazy"><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
       </div>
-      <h3>Bước 3</h3>
-      <p>Điền thông tin chủ sở hữu, thông tin sản phẩm và bấm đăng ký sản phẩm</p>
     </li>
   </ol>
   <div class="ew-activation-review" id="activation-review">
-    <p class="ew-lead">Sau khi đăng ký, cần 1-2 ngày để yêu cầu của bạn được phê duyệt.</p>
+    <p class="ew-activation-review-note"><strong>Lưu ý:</strong> Đối với các yêu cầu cần xét duyệt, thời gian chờ phê duyệt sau khi đăng ký là 1–2 ngày.</p>
     <div class="ew-activation-states">
       <article>
         <h3>Yêu cầu đang chờ phê duyệt</h3>
-        <div class="ew-activation-gallery">
+        <div class="ew-activation-gallery ew-activation-state-visual">
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-notice.png" alt="Thông báo đăng ký bảo hành đang được xét duyệt" width="1024" height="1536" loading="lazy"></span>
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-status.png" alt="Thông tin sản phẩm có trạng thái bảo hành Pending" width="1024" height="1536" loading="lazy"></span>
         </div>
       </article>
       <article>
         <h3>Yêu cầu đã được phê duyệt</h3>
-        <div class="ew-activation-gallery">
+        <div class="ew-activation-gallery ew-activation-state-visual">
           <span class="ew-activation-status-phone"><img src="assets/activation-approved-notice.png" alt="Thông báo sản phẩm đã được đăng ký thành công" width="1024" height="1536" loading="lazy"></span>
           <span class="ew-activation-status-phone"><img src="assets/activation-approved-status.png" alt="Sản phẩm đã được duyệt trong danh sách bảo hành đã đăng ký" width="1024" height="1536" loading="lazy"></span>
         </div>
       </article>
     </div>
+    <!-- Bổ sung hình hướng dẫn xem thông tin sản phẩm đã kích hoạt bảo hành khi khách hàng cung cấp. -->
   </div>
 </section>
 <div class="ew-connect-heading">
