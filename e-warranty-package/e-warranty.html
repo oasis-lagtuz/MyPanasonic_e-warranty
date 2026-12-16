@@ -202,7 +202,12 @@
 @media(max-width:760px){
   .ew-activation-steps{grid-template-columns:1fr;gap:32px}
 }
-.ew-connect{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;max-width:1100px;margin:0 auto;text-align:center}.ew-connect article{display:flex;flex-direction:column;min-width:0;padding:28px 24px;border:1px solid #ccc;border-radius:28px;background:#f5f5f5}.ew-connect article>p{margin:0 0 18px;color:#667085}.ew-connect-product{display:block;width:160px;max-width:100%;height:240px;object-fit:contain;margin:18px auto 24px;border-radius:12px}.ew-connect-air-conditioner{width:100%;max-width:300px}.ew-connect h3{font-size:18px;line-height:1.45;max-width:300px;margin:0 auto 12px;text-wrap:balance}.ew-connect button.ew-button{display:block;width:100%;max-width:240px;margin:auto auto 0;background:#505050;color:#fff;font-size:14px;font-weight:600;padding:12px 22px;transition:background-color .15s ease}.ew-connect button.ew-button:hover{background:#383838}
+.ew-connect{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;max-width:1100px;margin:0 auto;text-align:center}.ew-connect article{display:flex;flex-direction:column;min-width:0;padding:28px 24px;border:1px solid #ccc;border-radius:28px;background:#f5f5f5}.ew-connect article>p{margin:0 0 18px;color:#667085}.ew-connect-product{display:block;width:160px;max-width:100%;height:240px;object-fit:contain;margin:18px auto 24px;border-radius:12px}.ew-connect-air-conditioner{width:100%;max-width:300px}.ew-connect h3{font-size:18px;line-height:1.45;max-width:300px;margin:0 auto 12px;text-wrap:balance}.ew-connect button.ew-button{display:block;width:100%;max-width:240px;margin:auto auto 0;background:#505050;color:#fff;font-size:14px;font-weight:600;padding:12px 22px;transition:background-color .15s ease}.ew-connect button.ew-button:hover{background:#383838}
+@media(min-width:1001px){
+  .ew-connect article{padding:24px 15px}
+  .ew-connect h3{min-height:2lh;display:flex;align-items:center;justify-content:center}
+  .ew-connect button.ew-button{padding:12px 8px}
+}
 @media(max-width:1000px){
   .ew-connect{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -646,33 +651,34 @@
   </div>
 </section>
 <div class="ew-connect-heading">
-  <h2>Hướng dẫn tìm <em>Model Number &amp; Serial Number</em></h2>
+  <h2>Xem hướng dẫn chi tiết tìm <em>Model Number &amp; Serial Number</em> của từng sản phẩm bên dưới</h2>
   <p class="ew-lead">Lựa chọn sản phẩm mà bạn cần xem vị trí thông tin và cách nhận biết Model Number, Serial Number.</p>
 </div>
 <div id="connect" class="ew-connect">
   <article>
     <h3>Máy giặt</h3>
     <img class="ew-connect-product" src="assets/connected-washing-machine.png" alt="Máy giặt Panasonic NA-24VDW1 màu đen, cửa trước" width="5427" height="7680" loading="lazy">
-    <p>Tìm Model Number và Serial Number trên tem máy, vỏ hộp hoặc phiếu bảo hành.</p>
     <button class="ew-button" type="button" aria-haspopup="dialog" aria-controls="model-guide-dialog" data-model-guide="model-guide-washer">Xem hướng dẫn</button>
   </article>
   <article>
     <h3>Tủ lạnh</h3>
     <img class="ew-connect-product" src="assets/connected-refrigerator.png" alt="Tủ lạnh Panasonic màu đen, bốn cửa" width="1024" height="1536" loading="lazy">
-    <p>Xem vị trí tem bên trong tủ lạnh và cách nhận biết mã Model, Serial.</p>
     <button class="ew-button" type="button" aria-haspopup="dialog" aria-controls="model-guide-dialog" data-model-guide="model-guide-fridge">Xem hướng dẫn</button>
   </article>
   <article>
     <h3>Máy lạnh</h3>
     <img class="ew-connect-product ew-connect-air-conditioner" src="assets/connected-air-conditioner.png" alt="Máy lạnh Panasonic màu trắng, cánh gió đang mở" width="9600" height="5398" loading="lazy">
-    <p>Xác định vị trí tem thông số và mã Model, Serial cần dùng trên dàn lạnh hoặc dàn nóng.</p>
     <button class="ew-button" type="button" aria-haspopup="dialog" aria-controls="model-guide-dialog" data-model-guide="model-guide-ac">Xem hướng dẫn</button>
   </article>
   <article>
     <h3>Đồ gia dụng nhỏ</h3>
     <img class="ew-connect-product" src="assets/panasonic-hair-dryer.png" alt="Máy sấy tóc Panasonic" width="624" height="624" loading="lazy">
-    <p>Tìm vị trí và cách nhận biết mã Model, Serial của từng loại đồ gia dụng Panasonic.</p>
     <button class="ew-button" type="button" aria-haspopup="dialog" aria-controls="model-guide-dialog" data-model-guide="model-guide-small">Xem hướng dẫn</button>
+  </article>
+  <article>
+    <h3>Máy ảnh Lumix</h3>
+    <img class="ew-connect-product" src="assets/connected-lumix.webp" alt="Máy ảnh Panasonic Lumix DC-ZS99 màu đen" width="440" height="295" loading="lazy">
+    <button class="ew-button" type="button" aria-haspopup="dialog" aria-controls="model-guide-dialog" data-model-guide="model-guide-lumix">Xem hướng dẫn</button>
   </article>
 </div>
 </div></section>
@@ -926,6 +932,12 @@
     <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho đồ gia dụng nhỏ">
       <div class="ew-guide-image ew-guide-image--table"><img src="assets/popup-huongdankichhoat.png" alt="Bảng vị trí và ví dụ về mã Model Number và Serial Number của đồ gia dụng nhỏ Panasonic" width="1672" height="941" loading="lazy"></div>
     </div>
+  </article>
+  <article id="model-guide-lumix" hidden>
+    <h2 id="model-guide-lumix-title">Hướng dẫn tìm Model/Serial cho máy ảnh Lumix</h2>
+    <p>Kiểm tra tem thông số ở mặt đáy thân máy ảnh. Mã Model thường bắt đầu bằng DMC- hoặc DC-; số Serial là dãy ký tự riêng của sản phẩm.</p>
+    <img src="assets/model-guide-lumix.webp" alt="Ví dụ trên máy ảnh Lumix DMC-LX100: mã Model được khoanh xanh, số Serial được khoanh đỏ ở mặt đáy thân máy" width="416" height="229" loading="lazy" style="display:block;width:100%;max-width:416px;height:auto;margin:0 auto;border-radius:10px">
+    <p style="margin-top:12px;text-align:center">Hình minh họa vị trí mã Model và số Serial trên máy ảnh Lumix.</p>
   </article>
 </dialog>
 
