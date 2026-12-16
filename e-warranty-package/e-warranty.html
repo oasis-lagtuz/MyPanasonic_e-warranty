@@ -593,7 +593,7 @@
       <button class="ew-register-phone" type="button" data-register-phone="0" data-slot="center" aria-label="Phóng to màn hình: Tải ứng dụng My Panasonic+"><span class="ew-step-phone"><img src="assets/step-download-cutout.png" alt="Màn hình tải My Panasonic+ trên App Store" width="1122" height="1402" loading="lazy"></span></button>
       <button class="ew-register-phone" type="button" data-register-phone="1" data-slot="right" aria-label="Xem bước 2: Tạo tài khoản / đăng nhập"><span class="ew-step-phone"><img src="assets/step-account-cutout.png" alt="Trang chủ My Panasonic+ sau khi đăng nhập" width="1122" height="1402" loading="lazy"></span></button>
       <button class="ew-register-phone" type="button" data-register-phone="2" data-slot="hidden" aria-hidden="true" tabindex="-1" aria-label="Xem bước 3: Đăng ký sản phẩm Panasonic"><span class="ew-step-phone"><img src="assets/step-product-cutout.png" alt="Màn hình đăng ký sản phẩm: nhập model và số sê-ri" width="1122" height="1402" loading="lazy"></span></button>
-      <button class="ew-register-phone" type="button" data-register-phone="3" data-slot="left" aria-label="Xem bước 4: Đăng ký hoàn tất"><span class="ew-step-phone ew-step-phone--complete"><img src="assets/step-complete.png" alt="Thông báo đăng ký sản phẩm thành công" width="1024" height="1536" loading="lazy"></span></button>
+      <button class="ew-register-phone" type="button" data-register-phone="3" data-slot="hidden" aria-hidden="true" tabindex="-1" aria-label="Xem bước 4: Đăng ký hoàn tất"><span class="ew-step-phone ew-step-phone--complete"><img src="assets/step-complete.png" alt="Thông báo đăng ký sản phẩm thành công" width="1024" height="1536" loading="lazy"></span></button>
   </div>
   <div class="ew-register-pagination" role="group" aria-label="Chọn bước đăng ký sản phẩm">
       <button type="button" class="ew-register-dot" data-register-dot="0" aria-label="Bước 01: Tải ứng dụng My Panasonic+" aria-current="step"><span aria-hidden="true"></span></button>
@@ -623,7 +623,7 @@
     timer = setTimeout(() => select(active + 1), 2500);
   }
   function render() {
-    const previous = wrap(active - 1), next = wrap(active + 1);
+    const previous = active - 1, next = active + 1;
     phones.forEach((phone, i) => {
       const slot = i === active ? 'center' : i === previous ? 'left' : i === next ? 'right' : 'hidden';
       phone.dataset.slot = slot;
