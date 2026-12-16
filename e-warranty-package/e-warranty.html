@@ -504,6 +504,40 @@
   .ew-guide-dialog{padding:34px 14px 16px}
   .ew-guide-dialog .ew-guide-scroll-note{display:block;margin:0 0 8px;font-size:13px}
 }
+
+/* Registration carousel: existing application assets, with responsive perspective. */
+.ew-register-carousel{max-width:980px;margin:32px auto 32px;position:relative;color:#101f43}
+.ew-register-copy{display:grid;max-width:720px;min-height:110px;margin:0 auto;align-items:start;text-align:center}
+.ew-register-step-copy{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(12px);pointer-events:none;transition:opacity 260ms ease,transform 500ms cubic-bezier(.2,.7,.2,1),visibility 0s linear 500ms}
+.ew-register-step-copy.is-active{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto;transition:opacity 440ms ease 100ms,transform 600ms cubic-bezier(.2,.7,.2,1),visibility 0s}
+.ew-register-step-label{display:block;margin-bottom:8px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#0077df;text-transform:uppercase}
+.ew-register-step-copy h3{margin:0 0 10px;color:#101f43;font-size:clamp(21px,2.4vw,28px);line-height:1.25;letter-spacing:-.45px;font-weight:700;text-wrap:balance}
+.ew-register-step-copy p{max-width:620px;margin:0 auto;color:#737d8c;font-size:15px;line-height:1.7;text-wrap:pretty}
+.ew-register-carousel .ew-step-stores{margin:12px auto 20px;gap:8px}
+.ew-register-stage{--phone-w:clamp(210px,24vw,270px);--phone-shift:clamp(176px,25vw,270px);position:relative;isolation:isolate;perspective:1200px;width:100%;height:clamp(360px,42vw,475px);overflow:hidden;touch-action:pan-y;mask-image:linear-gradient(to bottom,#000 0%,#000 62%,rgba(0,0,0,.82) 76%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 62%,rgba(0,0,0,.82) 76%,transparent 100%)}
+.ew-register-phone{position:absolute;top:12px;left:50%;width:var(--phone-w);margin:0;padding:0;border:0;border-radius:24px;background:transparent;cursor:pointer;transform-origin:50% 15%;transform-style:preserve-3d;backface-visibility:hidden;will-change:transform,opacity;transition:transform 720ms cubic-bezier(.22,.75,.22,1),opacity 640ms ease;filter:drop-shadow(0 12px 24px rgba(20,34,60,.12));-webkit-tap-highlight-color:transparent}
+.ew-register-phone[data-slot="center"]{z-index:3;transform:translate3d(-50%,0,0) rotateY(0) scale(1);opacity:1;cursor:zoom-in}
+.ew-register-phone[data-slot="left"]{z-index:2;transform:translate3d(calc(-50% - var(--phone-shift)),47px,-55px) rotateY(24deg) scale(.79);opacity:.88}
+.ew-register-phone[data-slot="right"]{z-index:2;transform:translate3d(calc(-50% + var(--phone-shift)),47px,-55px) rotateY(-24deg) scale(.79);opacity:.88}
+.ew-register-phone[data-slot="hidden"]{z-index:0;transform:translate3d(-50%,70px,-220px) scale(.65);opacity:0;pointer-events:none}
+.ew-register-phone:focus-visible,.ew-register-dot:focus-visible{outline:3px solid #1685ef;outline-offset:4px}
+.ew-register-pagination{display:flex;justify-content:center;align-items:center;gap:4px;min-height:32px;margin:0 auto}
+.ew-register-dot{display:grid;place-items:center;min-width:36px;height:36px;padding:0;border:0;background:none;border-radius:18px;cursor:pointer}
+.ew-register-dot span{display:block;width:8px;height:8px;border-radius:8px;background:#aab5c4;transition:width .25s ease,background-color .25s ease}
+.ew-register-dot[aria-current="step"] span{width:22px;background:#0077df}
+@media(max-width:760px){
+  .ew-register-carousel{margin:28px auto 24px}
+  .ew-register-copy{min-height:112px}
+  .ew-register-step-copy h3{font-size:22px}
+  .ew-register-step-copy p{font-size:14px;line-height:1.65}
+  .ew-register-stage{--phone-w:clamp(180px,65vw,240px);--phone-shift:180px;height:clamp(320px,102vw,420px);mask-image:linear-gradient(to bottom,#000 0%,#000 68%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 68%,transparent 100%)}
+  .ew-register-phone[data-slot="left"]{transform:translate3d(calc(-50% - 105vw),20px,0) scale(.86);opacity:0;pointer-events:none}
+  .ew-register-phone[data-slot="right"]{transform:translate3d(calc(-50% + 105vw),20px,0) scale(.86);opacity:0;pointer-events:none}
+  .ew-register-phone[data-slot="hidden"]{opacity:0;pointer-events:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .ew-register-phone,.ew-register-step-copy,.ew-register-step-copy.is-active,.ew-register-dot span{transition:none}
+}
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
@@ -531,46 +565,152 @@
 <section id="intro" class="ew-section ew-intro"><div class="page-width"><h1>Bốn lý do khiến nhiều khách hàng<br><em>chuyển sang bảo hành điện tử.</em></h1><p class="ew-lead">Không cần giữ giấy bảo hành — mọi thông tin được lưu trên ứng dụng để bạn dễ quản lý hơn.</p><div class="ew-benefits"><article class="ew-benefit"><span class="ew-number">1</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 28H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h13l7 7v5M19 3v5a2 2 0 0 0 2 2h5M8 13h9M8 18h5M8 23h3"/><circle cx="24" cy="24" r="7"/><path d="m19 19 10 10"/></svg></div><h3>Không cần giữ<br>giấy bảo hành</h3><p>Thông tin bảo hành được lưu trữ trên ứng dụng, giúp bạn dễ dàng quản lý hơn.</p></article><article class="ew-benefit"><span class="ew-number">2</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M16 8v9l4 4"/></svg></div><h3>Dễ dàng quản lý<br>thông tin bảo hành</h3><p>Dễ dàng kiểm tra thời hạn bảo hành, ngày hết hạn và tình trạng sản phẩm ngay trên ứng dụng.</p></article><article class="ew-benefit ew-benefit--long-heading"><span class="ew-number">3</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 27H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h19a3 3 0 0 1 3 3v7M9 2v7M22 2v7M3 12h25M8 18h6M8 23h3"/><circle cx="24" cy="24" r="7"/><path d="m20.5 24 2.5 2.5 4.5-5"/></svg></div><h3>Chủ động chăm sóc sản phẩm<br>với dịch vụ chính hãng</h3><p>Đặt lịch vệ sinh, bảo dưỡng hoặc sửa chữa trực tiếp trên ứng dụng với đội ngũ kỹ thuật Panasonic.</p></article><article class="ew-benefit"><span class="ew-number">4</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="12" r="9"/><path d="m16 7 1.5 3.2 3.5.5-2.5 2.5.6 3.5-3.1-1.7-3.1 1.7.6-3.5-2.5-2.5 3.5-.5L16 7ZM10 19l-3 11 6-3 3 3 3-11M22 19l3 11-6-3"/></svg></div><h3>Nâng hạng thành viên,<br>mở rộng đặc quyền</h3><p>Mở khóa các quyền lợi chăm sóc sản phẩm đặc biệt, từ Vệ sinh bảo dưỡng đến Bảo hành mở rộng khi đạt hạng Platinum hoặc Diamond.</p></article></div></div></section><section id="register" class="ew-register"><div class="page-width">
 <h2>Hướng dẫn <em>đăng ký bảo hành</em></h2>
 <p class="ew-lead ew-register-lead">Bạn chỉ cần tải My Panasonic+, đăng nhập/đăng ký tài khoản mới và đăng ký sản phẩm để hoàn tất kích hoạt bảo hành điện tử.</p>
-<ol class="ew-steps" role="list">
-  <li>
-    <span class="ew-step-number" aria-hidden="true">01</span>
-    <button class="ew-step-preview" type="button" aria-label="Phóng to: Màn hình tải My Panasonic+ trên App Store"><span class="ew-step-phone"><img src="assets/step-download-cutout.png" alt="Màn hình tải My Panasonic+ trên App Store" width="1122" height="1402" loading="lazy"></span></button>
-    <div class="ew-step-description">
-      <span class="ew-step-label">Bước 1:</span>
-      <h3>Tải ứng dụng My Panasonic+</h3>
-      <p>Tải ứng dụng trên App Store hoặc Google Play.</p><div class="ew-step-stores"><a class="ew-store-badge" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"><svg viewBox="0 0 24 28" fill="currentColor" aria-hidden="true"><path d="M16 5c1-1 2-3 2-5-2 0-4 1-5 3-1 1-2 3-1 4 1 0 3-1 4-2ZM20 15c0-3 2-5 3-5-2-3-4-4-6-4-2 0-4 2-5 2s-3-2-5-2c-4 0-7 4-7 8 0 5 4 13 7 13 2 0 3-1 5-1s3 1 5 1c3 0 6-5 7-8-2-1-4-2-4-4Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="ew-store-badge" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M2 1v26l13-13Z" fill="#3bccff"/><path d="m2 1 16 9-3 4Z" fill="#38d982"/><path d="m2 27 16-9-3-4Z" fill="#ff4e63"/><path d="m15 14 3-4 6 4-6 4Z" fill="#ffd44b"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a></div>
-    </div>
-  </li>
-  <li>
-    <span class="ew-step-number" aria-hidden="true">02</span>
-    <button class="ew-step-preview" type="button" aria-label="Phóng to: Trang chủ My Panasonic+ sau khi đăng nhập"><span class="ew-step-phone"><img src="assets/step-account-cutout.png" alt="Trang chủ My Panasonic+ sau khi đăng nhập" width="1122" height="1402" loading="lazy"></span></button>
-    <div class="ew-step-description">
-      <span class="ew-step-label">Bước 2:</span>
-      <h3>Tạo tài khoản /<br>đăng nhập</h3>
-      <p>Sử dụng số điện thoại hoặc email để bắt đầu quản lý sản phẩm.</p>
-    </div>
-  </li>
-  <li>
-    <span class="ew-step-number" aria-hidden="true">03</span>
-    <button class="ew-step-preview" type="button" aria-label="Phóng to: Màn hình đăng ký sản phẩm: nhập model và số sê-ri"><span class="ew-step-phone"><img src="assets/step-product-cutout.png" alt="Màn hình đăng ký sản phẩm: nhập model và số sê-ri" width="1122" height="1402" loading="lazy"></span></button>
-    <div class="ew-step-description">
-      <span class="ew-step-label">Bước 3:</span>
-      <h3>Đăng ký sản phẩm Panasonic</h3>
-      <p>Quét mã hoặc nhập thông tin sản phẩm theo hướng dẫn trên ứng dụng.</p>
-    </div>
-  </li>
-  <li>
-    <span class="ew-step-number" aria-hidden="true">04</span>
-    <button class="ew-step-preview" type="button" aria-label="Phóng to: Thông báo đăng ký sản phẩm thành công">
-      <span class="ew-step-phone ew-step-phone--complete"><img src="assets/step-complete.png" alt="Thông báo đăng ký sản phẩm thành công" width="1024" height="1536" loading="lazy"></span>
-    </button>
-    <div class="ew-step-description">
-      <span class="ew-step-label">Bước 4:</span>
-      <h3>Đăng ký hoàn tất</h3>
-      <p>Sản phẩm được lưu vào tài khoản và tự động liên kết với thông tin bảo hành hợp lệ.</p>
-    </div>
-  </li>
-</ol>
+<div class="ew-register-carousel" role="region" aria-roledescription="bộ trình chiếu" aria-label="Các bước đăng ký sản phẩm My Panasonic+">
+  <div class="ew-register-copy" aria-live="polite" aria-atomic="true">
+      <div class="ew-register-step-copy is-active" data-register-copy="0" aria-hidden="false">
+        <span class="ew-register-step-label">Bước 01</span>
+        <h3>Tải ứng dụng My Panasonic+</h3>
+        <p>Tải ứng dụng trên App Store hoặc Google Play.</p>
+      </div>
+      <div class="ew-register-step-copy" data-register-copy="1" aria-hidden="true">
+        <span class="ew-register-step-label">Bước 02</span>
+        <h3>Tạo tài khoản / đăng nhập</h3>
+        <p>Sử dụng số điện thoại hoặc email để bắt đầu quản lý sản phẩm.</p>
+      </div>
+      <div class="ew-register-step-copy" data-register-copy="2" aria-hidden="true">
+        <span class="ew-register-step-label">Bước 03</span>
+        <h3>Đăng ký sản phẩm Panasonic</h3>
+        <p>Quét mã hoặc nhập thông tin sản phẩm theo hướng dẫn trên ứng dụng.</p>
+      </div>
+      <div class="ew-register-step-copy" data-register-copy="3" aria-hidden="true">
+        <span class="ew-register-step-label">Bước 04</span>
+        <h3>Đăng ký hoàn tất</h3>
+        <p>Sản phẩm được lưu vào tài khoản và tự động liên kết với thông tin bảo hành hợp lệ.</p>
+      </div>
+  </div>
+  <div class="ew-step-stores"><a class="ew-store-badge" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"><svg viewBox="0 0 24 28" fill="currentColor" aria-hidden="true"><path d="M16 5c1-1 2-3 2-5-2 0-4 1-5 3-1 1-2 3-1 4 1 0 3-1 4-2ZM20 15c0-3 2-5 3-5-2-3-4-4-6-4-2 0-4 2-5 2s-3-2-5-2c-4 0-7 4-7 8 0 5 4 13 7 13 2 0 3-1 5-1s3 1 5 1c3 0 6-5 7-8-2-1-4-2-4-4Z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="ew-store-badge" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"><svg viewBox="0 0 24 28" aria-hidden="true"><path d="M2 1v26l13-13Z" fill="#3bccff"/><path d="m2 1 16 9-3 4Z" fill="#38d982"/><path d="m2 27 16-9-3-4Z" fill="#ff4e63"/><path d="m15 14 3-4 6 4-6 4Z" fill="#ffd44b"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a></div>
+  <div class="ew-register-stage" aria-label="Màn hình hướng dẫn đăng ký sản phẩm">
+      <button class="ew-register-phone" type="button" data-register-phone="0" data-slot="center" aria-label="Phóng to màn hình: Tải ứng dụng My Panasonic+"><span class="ew-step-phone"><img src="assets/step-download-cutout.png" alt="Màn hình tải My Panasonic+ trên App Store" width="1122" height="1402" loading="lazy"></span></button>
+      <button class="ew-register-phone" type="button" data-register-phone="1" data-slot="right" aria-label="Xem bước 2: Tạo tài khoản / đăng nhập"><span class="ew-step-phone"><img src="assets/step-account-cutout.png" alt="Trang chủ My Panasonic+ sau khi đăng nhập" width="1122" height="1402" loading="lazy"></span></button>
+      <button class="ew-register-phone" type="button" data-register-phone="2" data-slot="hidden" aria-hidden="true" tabindex="-1" aria-label="Xem bước 3: Đăng ký sản phẩm Panasonic"><span class="ew-step-phone"><img src="assets/step-product-cutout.png" alt="Màn hình đăng ký sản phẩm: nhập model và số sê-ri" width="1122" height="1402" loading="lazy"></span></button>
+      <button class="ew-register-phone" type="button" data-register-phone="3" data-slot="left" aria-label="Xem bước 4: Đăng ký hoàn tất"><span class="ew-step-phone ew-step-phone--complete"><img src="assets/step-complete.png" alt="Thông báo đăng ký sản phẩm thành công" width="1024" height="1536" loading="lazy"></span></button>
+  </div>
+  <div class="ew-register-pagination" role="group" aria-label="Chọn bước đăng ký sản phẩm">
+      <button type="button" class="ew-register-dot" data-register-dot="0" aria-label="Bước 01: Tải ứng dụng My Panasonic+" aria-current="step"><span aria-hidden="true"></span></button>
+      <button type="button" class="ew-register-dot" data-register-dot="1" aria-label="Bước 02: Tạo tài khoản / đăng nhập"><span aria-hidden="true"></span></button>
+      <button type="button" class="ew-register-dot" data-register-dot="2" aria-label="Bước 03: Đăng ký sản phẩm Panasonic"><span aria-hidden="true"></span></button>
+      <button type="button" class="ew-register-dot" data-register-dot="3" aria-label="Bước 04: Đăng ký hoàn tất"><span aria-hidden="true"></span></button>
+  </div>
+</div><script>
+(() => {
+  const root = document.querySelector('#register .ew-register-carousel');
+  if (!root) return;
+  const stage = root.querySelector('.ew-register-stage');
+  const copyRegion = root.querySelector('.ew-register-copy');
+  const phones = [...root.querySelectorAll('[data-register-phone]')];
+  const copies = [...root.querySelectorAll('[data-register-copy]')];
+  const dots = [...root.querySelectorAll('[data-register-dot]')];
+  const mobile = window.matchMedia('(max-width: 760px)');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const hoverCapable = window.matchMedia('(hover: hover) and (pointer: fine)');
+  let active = 0, hovering = false, timer = 0, hoverLockUntil = 0;
+  let lastPointer = null, swipe = null, ignoreClickUntil = 0;
+  const wrap = i => (i + phones.length) % phones.length;
+  function stop() { clearTimeout(timer); timer = 0; }
+  function schedule() {
+    stop();
+    if (!hovering || mobile.matches || reduced.matches || !hoverCapable.matches || document.hidden || stage.contains(document.activeElement)) return;
+    timer = setTimeout(() => select(active + 1), 2500);
+  }
+  function render() {
+    const previous = wrap(active - 1), next = wrap(active + 1);
+    phones.forEach((phone, i) => {
+      const slot = i === active ? 'center' : i === previous ? 'left' : i === next ? 'right' : 'hidden';
+      phone.dataset.slot = slot;
+      const hidden = slot === 'hidden' || (mobile.matches && slot !== 'center');
+      phone.setAttribute('aria-hidden', String(hidden));
+      phone.tabIndex = hidden ? -1 : 0;
+      const title = copies[i].querySelector('h3').textContent;
+      phone.setAttribute('aria-label', i === active ? 'Phóng to màn hình: ' + title : 'Xem bước ' + (i + 1) + ': ' + title);
+    });
+    copies.forEach((panel,i) => {
+      panel.classList.toggle('is-active', i === active);
+      panel.setAttribute('aria-hidden', String(i !== active));
+    });
+    dots.forEach((dot,i) => {
+      if (i === active) dot.setAttribute('aria-current','step');
+      else dot.removeAttribute('aria-current');
+    });
+  }
+  function select(index) {
+    const next = wrap(index);
+    if (next !== active) {
+      active = next;
+      hoverLockUntil = performance.now() + (reduced.matches ? 0 : 740);
+      render();
+    }
+    schedule();
+  }
+  stage.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse' && event.pointerType !== 'pen') return;
+    hovering = true;
+    lastPointer = null;
+    copyRegion.setAttribute('aria-live', 'off');
+    schedule();
+  });
+  stage.addEventListener('pointerleave', () => {
+    hovering = false; lastPointer = null; stop();
+    copyRegion.setAttribute('aria-live', 'polite');
+  });
+  stage.addEventListener('pointermove', event => {
+    if (!hovering || !hoverCapable.matches || mobile.matches || event.pointerType === 'touch') return;
+    const point = [event.clientX,event.clientY];
+    if (lastPointer && Math.abs(lastPointer[0]-point[0])+Math.abs(lastPointer[1]-point[1]) < 2) return;
+    lastPointer = point;
+    if (performance.now() < hoverLockUntil) return;
+    const phone = event.target.closest('[data-register-phone]');
+    if (phone && (phone.dataset.slot === 'left' || phone.dataset.slot === 'right')) select(Number(phone.dataset.registerPhone));
+  });
+  stage.addEventListener('focusin', stop);
+  stage.addEventListener('focusout', () => setTimeout(schedule,0));
+  stage.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'touch') swipe = { id:event.pointerId, x:event.clientX, y:event.clientY };
+  });
+  stage.addEventListener('pointerup', event => {
+    if (!swipe || swipe.id !== event.pointerId) return;
+    const dx = event.clientX-swipe.x, dy = event.clientY-swipe.y;
+    swipe = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)*1.2) {
+      ignoreClickUntil = performance.now()+450;
+      select(active+(dx<0?1:-1));
+    }
+  });
+  stage.addEventListener('pointercancel', () => { swipe = null; });
+  phones.forEach((phone,i) => phone.addEventListener('click', event => {
+    if (performance.now() < ignoreClickUntil) { event.preventDefault(); return; }
+    if (i !== active) { select(i); return; }
+    const dialog = document.querySelector('.ew-mockup-dialog');
+    if (!dialog || dialog.open) return;
+    stop(); hovering = false;
+    const sourcePhone = phone.querySelector('img');
+    const image = dialog.querySelector('img');
+    image.src = sourcePhone.src; image.alt = sourcePhone.alt;
+    dialog.showModal();
+  }));
+  dots.forEach((dot,i) => dot.addEventListener('click', () => select(i)));
+  root.addEventListener('keydown', event => {
+    const keys = {ArrowRight:active+1,ArrowLeft:active-1,Home:0,End:phones.length-1};
+    if (!(event.key in keys)) return;
+    event.preventDefault(); select(keys[event.key]);
+    dots[active].focus({preventScroll:true});
+  });
+  mobile.addEventListener('change', () => { render(); schedule(); });
+  reduced.addEventListener('change', schedule);
+  hoverCapable.addEventListener('change', schedule);
+  document.addEventListener('visibilitychange', schedule);
+  render();
+})();
+</script>
 <div class="ew-register-note"><span><span aria-hidden="true">ⓘ</span> Thông tin và điều kiện bảo hành áp dụng theo từng sản phẩm. Vui lòng kiểm tra chi tiết trong ứng dụng.</span></div>
 <a class="ew-register-cta" href="#app">
   <span class="ew-button ew-white"><span>Tối ưu trải nghiệm <strong>cùng My Panasonic+</strong></span><span aria-hidden="true">→</span></span>
