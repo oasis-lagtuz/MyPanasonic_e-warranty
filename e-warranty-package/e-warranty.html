@@ -598,8 +598,11 @@
 .ew-issue-dialog .ew-issue-popup-image img{width:160%;left:-30%;top:-21.052632%}
 .ew-issue-popup-image .ew-issue-image-action{position:absolute;display:block;padding:0;background:transparent;border:0;border-radius:6px;cursor:pointer}
 .ew-issue-popup-image .ew-issue-image-action[hidden]{display:none}
-.ew-issue-popup-image .ew-issue-image-contact{left:70.8333%;top:81.3158%;width:22.3333%;height:8.8158%}
-.ew-issue-popup-image .ew-issue-image-dismiss{left:55.9167%;top:78.8158%;width:17.75%;height:8.8158%}
+.ew-issue-dialog .ew-issue-popup-image--unsupported{aspect-ratio:1200 / 620}
+.ew-issue-dialog .ew-issue-popup-image--unsupported img{width:160%;left:-30%;top:-38.709677%}
+.ew-issue-dialog .ew-issue-popup-image--date{aspect-ratio:1080 / 420}
+.ew-issue-dialog .ew-issue-popup-image--date img{width:177.777778%;left:-38.888889%;top:-78.571429%}
+.ew-issue-popup-image--unsupported .ew-issue-image-contact{left:36.8%;top:84.2%;width:21%;height:7.2%}
 .ew-issue-popup-image .ew-issue-image-action:focus-visible{outline:3px solid #1685ef;outline-offset:2px}
 @media(max-width:760px){.ew-issue-dialog .ew-guide-scroll-note{display:block;margin:0 0 8px;font-size:13px}}
 
@@ -926,7 +929,7 @@
             <span class="ew-issue-title" id="warranty-issue-unsupported-title">Sản phẩm chưa hỗ trợ KHBH điện tử</span>
             <span class="ew-issue-description">Một số sản phẩm chưa áp dụng kích hoạt bảo hành điện tử trên ứng dụng.</span>
           </label>
-          <button class="ew-issue-action" type="button" aria-haspopup="dialog" aria-describedby="warranty-issue-unsupported-title" data-issue-image="assets/popup-issue-spchuahotro.png" data-issue-image-alt="Danh sách sản phẩm chưa hỗ trợ kích hoạt bảo hành điện tử và hướng dẫn liên hệ Panasonic." data-resolution="Kiểm tra lại mã model trên tem sản phẩm. Nếu ứng dụng vẫn báo chưa hỗ trợ, giữ hóa đơn và hỏi nơi mua hàng hoặc bộ phận hỗ trợ Panasonic về cách bảo hành áp dụng cho model của bạn.">
+          <button class="ew-issue-action" type="button" aria-haspopup="dialog" aria-describedby="warranty-issue-unsupported-title" data-issue-image="assets/popup-issue-spchuahotro-v2.png" data-issue-image-alt="Danh sách sản phẩm chưa hỗ trợ kích hoạt bảo hành điện tử và hướng dẫn liên hệ Panasonic." data-resolution="Kiểm tra lại mã model trên tem sản phẩm. Nếu ứng dụng vẫn báo chưa hỗ trợ, giữ hóa đơn và hỏi nơi mua hàng hoặc bộ phận hỗ trợ Panasonic về cách bảo hành áp dụng cho model của bạn.">
             Xem cách xử lý <span aria-hidden="true">→</span>
           </button>
         </div>
@@ -942,7 +945,7 @@
             <span class="ew-issue-title" id="warranty-issue-date-title">Sai ngày nhận hàng thực tế</span>
             <span class="ew-issue-description">Ngày mua chưa chính xác hoặc không khớp với chứng từ mua hàng.</span>
           </label>
-          <button class="ew-issue-action" type="button" aria-haspopup="dialog" aria-describedby="warranty-issue-date-title" data-issue-image="assets/popup-issue-saingaymuahang.png" data-issue-image-alt="Định dạng ngày mua hàng hợp lệ YYYY-MM-DD và ví dụ." data-resolution="Mở hóa đơn hoặc chứng từ mua hàng và chọn lại ngày mua trong ứng dụng theo đúng ngày ghi trên chứng từ. Kiểm tra ngày, tháng và năm trước khi gửi lại.">
+          <button class="ew-issue-action" type="button" aria-haspopup="dialog" aria-describedby="warranty-issue-date-title" data-issue-image="assets/popup-issue-saingaymuahang-v2.png" data-issue-image-alt="Định dạng ngày mua hàng hợp lệ YYYY-MM-DD và ví dụ." data-resolution="Mở hóa đơn hoặc chứng từ mua hàng và chọn lại ngày mua trong ứng dụng theo đúng ngày ghi trên chứng từ. Kiểm tra ngày, tháng và năm trước khi gửi lại.">
             Xem cách xử lý <span aria-hidden="true">→</span>
           </button>
         </div>
@@ -960,8 +963,8 @@
       <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn xử lý lỗi kích hoạt bảo hành">
         <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-saimodel.png" hidden><img src="assets/popup-issue-saimodel.png?v=9983a197b374" alt="Ví dụ tem Model Number và Serial Number, lưu ý nhập đúng mã và định dạng." width="1920" height="1080" loading="eager" decoding="async"></div>
         <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-minhchung.png" hidden><img src="assets/popup-issue-minhchung.png?v=16a0b8f59120" alt="Ví dụ minh chứng mua hàng hợp lệ và chưa hợp lệ." width="1920" height="1080" loading="eager" decoding="async"></div>
-        <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-spchuahotro.png" hidden><img src="assets/popup-issue-spchuahotro.png?v=4d1736be2280" alt="Danh sách sản phẩm chưa hỗ trợ kích hoạt bảo hành điện tử và hướng dẫn liên hệ Panasonic." width="1920" height="1080" loading="eager" decoding="async"><a class="ew-issue-image-action ew-issue-image-contact" href="tel:18001593" aria-label="Liên hệ Hotline Panasonic 1800 1593"></a></div>
-        <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-saingaymuahang.png" hidden><img src="assets/popup-issue-saingaymuahang.png?v=00c5b3499467" alt="Định dạng ngày mua hàng hợp lệ YYYY-MM-DD và ví dụ." width="1920" height="1080" loading="eager" decoding="async"><button type="button" class="ew-issue-image-action ew-issue-image-dismiss" aria-label="Đã hiểu, đóng hướng dẫn"></button></div>
+        <div class="ew-guide-image ew-issue-popup-image ew-issue-popup-image--unsupported" data-issue-panel="assets/popup-issue-spchuahotro-v2.png" hidden><img src="assets/popup-issue-spchuahotro-v2.png?v=d085aa925dbc" alt="Danh sách sản phẩm chưa hỗ trợ kích hoạt bảo hành điện tử và hướng dẫn liên hệ Panasonic." width="1920" height="1080" loading="eager" decoding="async"><a class="ew-issue-image-action ew-issue-image-contact" href="tel:18001593" aria-label="Liên hệ Hotline Panasonic 1800 1593"></a></div>
+        <div class="ew-guide-image ew-issue-popup-image ew-issue-popup-image--date" data-issue-panel="assets/popup-issue-saingaymuahang-v2.png" hidden><img src="assets/popup-issue-saingaymuahang-v2.png?v=4a3642efc43e" alt="Định dạng ngày mua hàng hợp lệ YYYY-MM-DD và ví dụ." width="1920" height="1080" loading="eager" decoding="async"></div>
       </div>
     </div>
     <h3>Nguyên nhân</h3>
@@ -1086,7 +1089,6 @@
     img.addEventListener('error', updateImageStatus);
     if (typeof img.decode === 'function') img.decode().catch(() => {});
   });
-  imageView.querySelector('.ew-issue-image-dismiss').addEventListener('click', () => dialog.close());
 
   troubleshooting.querySelectorAll('.ew-issue-action').forEach(button => {
     button.addEventListener('click', () => {
