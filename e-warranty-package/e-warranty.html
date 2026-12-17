@@ -593,6 +593,8 @@
 
 /* Trim only empty margins from the original 1920 × 1080 troubleshooting artwork. */
 .ew-issue-dialog .ew-issue-popup-image{min-width:680px;aspect-ratio:1200 / 760}
+.ew-issue-dialog .ew-issue-popup-image[hidden],.ew-issue-dialog .ew-issue-image-status[hidden]{display:none!important}
+.ew-issue-image-status{margin:0 0 10px;color:#737d8c;font-size:14px;text-align:center}
 .ew-issue-dialog .ew-issue-popup-image img{width:160%;left:-30%;top:-21.052632%}
 .ew-issue-popup-image .ew-issue-image-action{position:absolute;display:block;padding:0;background:transparent;border:0;border-radius:6px;cursor:pointer}
 .ew-issue-popup-image .ew-issue-image-action[hidden]{display:none}
@@ -949,8 +951,12 @@
     <h2 id="warranty-issue-dialog-title"></h2>
     <div class="ew-issue-illustration" hidden>
       <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
+      <p class="ew-issue-image-status" role="status" hidden></p>
       <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn xử lý lỗi kích hoạt bảo hành">
-        <div class="ew-guide-image ew-issue-popup-image"><img src="assets/popup-issue-saimodel.png" alt="Ví dụ tem Model Number và Serial Number, lưu ý nhập đúng mã và định dạng." width="1920" height="1080" loading="lazy"><a class="ew-issue-image-action ew-issue-image-contact" href="tel:18001593" aria-label="Liên hệ Hotline Panasonic 1800 1593" hidden></a><button type="button" class="ew-issue-image-action ew-issue-image-dismiss" aria-label="Đã hiểu, đóng hướng dẫn" hidden></button></div>
+        <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-saimodel.png" hidden><img src="assets/popup-issue-saimodel.png?v=9983a197b374" alt="Ví dụ tem Model Number và Serial Number, lưu ý nhập đúng mã và định dạng." width="1920" height="1080" loading="eager" decoding="async"></div>
+        <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-minhchung.png" hidden><img src="assets/popup-issue-minhchung.png?v=16a0b8f59120" alt="Ví dụ minh chứng mua hàng hợp lệ và chưa hợp lệ." width="1920" height="1080" loading="eager" decoding="async"></div>
+        <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-spchuahotro.png" hidden><img src="assets/popup-issue-spchuahotro.png?v=4d1736be2280" alt="Danh sách sản phẩm chưa hỗ trợ kích hoạt bảo hành điện tử và hướng dẫn liên hệ Panasonic." width="1920" height="1080" loading="eager" decoding="async"><a class="ew-issue-image-action ew-issue-image-contact" href="tel:18001593" aria-label="Liên hệ Hotline Panasonic 1800 1593"></a></div>
+        <div class="ew-guide-image ew-issue-popup-image" data-issue-panel="assets/popup-issue-saingaymuahang.png" hidden><img src="assets/popup-issue-saingaymuahang.png?v=00c5b3499467" alt="Định dạng ngày mua hàng hợp lệ YYYY-MM-DD và ví dụ." width="1920" height="1080" loading="eager" decoding="async"><button type="button" class="ew-issue-image-action ew-issue-image-dismiss" aria-label="Đã hiểu, đóng hướng dẫn"></button></div>
       </div>
     </div>
     <h3>Nguyên nhân</h3>
@@ -1059,10 +1065,23 @@
   const resolution = dialog.querySelector('.ew-issue-resolution');
   const illustration = dialog.querySelector('.ew-issue-illustration');
   const imageView = illustration.querySelector('.ew-guide-image-view');
-  const issueImage = imageView.querySelector('img');
-  const imageContact = imageView.querySelector('.ew-issue-image-contact');
-  const imageDismiss = imageView.querySelector('.ew-issue-image-dismiss');
-  imageDismiss.addEventListener('click', () => dialog.close());
+  const imageStatus = illustration.querySelector('.ew-issue-image-status');
+  const panels = new Map([...imageView.querySelectorAll('[data-issue-panel]')].map(panel => [panel.dataset.issuePanel, panel]));
+  let activePanel = null;
+  function updateImageStatus() {
+    if (!activePanel) { imageStatus.hidden = true; return; }
+    const img = activePanel.querySelector('img');
+    const ready = img.complete && img.naturalWidth > 0;
+    imageStatus.hidden = ready;
+    imageStatus.textContent = img.complete && !ready ? 'Không tải được hình hướng dẫn. Vui lòng tải lại trang.' : 'Đang tải hình hướng dẫn…';
+  }
+  panels.forEach(panel => {
+    const img = panel.querySelector('img');
+    img.addEventListener('load', updateImageStatus);
+    img.addEventListener('error', updateImageStatus);
+    if (typeof img.decode === 'function') img.decode().catch(() => {});
+  });
+  imageView.querySelector('.ew-issue-image-dismiss').addEventListener('click', () => dialog.close());
 
   troubleshooting.querySelectorAll('.ew-issue-action').forEach(button => {
     button.addEventListener('click', () => {
@@ -1071,15 +1090,11 @@
       title.textContent = card.querySelector('.ew-issue-title').textContent;
       cause.textContent = card.querySelector('.ew-issue-description').textContent;
       resolution.textContent = button.dataset.resolution;
-      const source = button.dataset.issueImage;
-      illustration.hidden = !source;
-      if (source) {
-        issueImage.src = source;
-        issueImage.alt = button.dataset.issueImageAlt;
-        imageView.setAttribute('aria-label', 'Hình hướng dẫn: ' + title.textContent);
-      }
-      imageContact.hidden = source !== 'assets/popup-issue-spchuahotro.png';
-      imageDismiss.hidden = source !== 'assets/popup-issue-saingaymuahang.png';
+      activePanel = panels.get(button.dataset.issueImage) || null;
+      panels.forEach(panel => { panel.hidden = panel !== activePanel; });
+      illustration.hidden = !activePanel;
+      if (activePanel) imageView.setAttribute('aria-label', 'Hình hướng dẫn: ' + title.textContent);
+      updateImageStatus();
       dialog.showModal();
       dialog.scrollTop = 0;
       if (!illustration.hidden) imageView.scrollLeft = 0;
