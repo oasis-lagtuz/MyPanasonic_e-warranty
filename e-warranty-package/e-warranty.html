@@ -971,10 +971,6 @@
         <div class="ew-guide-image ew-issue-popup-image ew-issue-popup-image--date" data-issue-panel="assets/popup-issue-saingaymuahang-v2.png" hidden><img src="assets/popup-issue-saingaymuahang-v2.png?v=4a3642efc43e" alt="Định dạng ngày mua hàng hợp lệ YYYY-MM-DD và ví dụ." width="1920" height="1080" loading="eager" decoding="async"></div>
       </div>
     </div>
-    <h3>Nguyên nhân</h3>
-    <p class="ew-issue-cause"></p>
-    <h3>Cách xử lý</h3>
-    <p class="ew-issue-resolution"></p>
   </dialog>
 </section>
 <section id="faq" class="ew-section ew-faq-section"><div class="page-width"><div class="ew-faq"><h3><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="10" r="5"/><path d="M6 29v-3a10 10 0 0 1 20 0v3"/></svg> FAQ</h3><div class="ew-faq-grid">
@@ -1073,8 +1069,6 @@
   const troubleshooting = document.querySelector('#warranty-troubleshooting');
   const dialog = troubleshooting.querySelector('dialog');
   const title = dialog.querySelector('h2');
-  const cause = dialog.querySelector('.ew-issue-cause');
-  const resolution = dialog.querySelector('.ew-issue-resolution');
   const illustration = dialog.querySelector('.ew-issue-illustration');
   const imageView = illustration.querySelector('.ew-guide-image-view');
   const imageStatus = illustration.querySelector('.ew-issue-image-status');
@@ -1099,8 +1093,6 @@
       const card = button.closest('.ew-issue-card');
       card.querySelector('input').checked = true;
       title.textContent = card.querySelector('.ew-issue-title').textContent;
-      cause.textContent = card.querySelector('.ew-issue-description').textContent;
-      resolution.textContent = button.dataset.resolution;
       activePanel = panels.get(button.dataset.issueImage) || null;
       panels.forEach(panel => { panel.hidden = panel !== activePanel; });
       illustration.hidden = !activePanel;
