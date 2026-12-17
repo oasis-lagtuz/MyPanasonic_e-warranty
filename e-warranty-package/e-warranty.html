@@ -598,6 +598,16 @@
 .ew-issue-popup-image .ew-issue-image-action:focus-visible{outline:3px solid #1685ef;outline-offset:2px}
 @media(max-width:760px){.ew-issue-dialog .ew-guide-scroll-note{display:block;margin:0 0 8px;font-size:13px}}
 
+
+/* Preserve original artwork; trim only the blank margins for the updated product guides. */
+#model-guide-cs .ew-guide-image--cs-v3{min-width:680px;aspect-ratio:1200 / 760}
+#model-guide-cs .ew-guide-image--cs-v3 img{width:160%;left:-30%;top:-21.052632%}
+#model-guide-fridge .ew-guide-image--fridge-v3{min-width:600px;aspect-ratio:1040 / 840}
+#model-guide-fridge .ew-guide-image--fridge-v3 img{width:184.615385%;left:-42.307692%;top:-13.095238%}
+#model-guide-lumix .ew-guide-image--lumix-v2{min-width:600px;aspect-ratio:1040 / 670}
+#model-guide-lumix .ew-guide-image--lumix-v2 img{width:184.615385%;left:-42.307692%;top:-29.850746%}
+@media(max-width:760px){#model-guide-fridge .ew-guide-scroll-note,#model-guide-ac .ew-guide-scroll-note,#model-guide-lumix .ew-guide-scroll-note{display:block;margin:0 0 8px;font-size:13px}}
+
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
@@ -1090,7 +1100,7 @@
     <h2 id="model-guide-fridge-title">Hướng dẫn tìm Model/Serial để kích hoạt bảo hành cho tủ lạnh</h2>
     <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
     <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho tủ lạnh">
-      <div class="ew-guide-image"><img src="assets/model-guide-fridge-v2.png" alt="Tem Model Number, Serial Number, mã QR trong ngăn mát và phiếu bảo hành tủ lạnh" width="1920" height="1080" loading="lazy"></div>
+      <div class="ew-guide-image ew-guide-image--fridge-v3"><img src="assets/model-guide-fridge-v3.png" alt="Hướng dẫn tìm mã Model và Serial trên tem tủ lạnh, mã QR trong ngăn mát và phiếu bảo hành" width="1920" height="1080" loading="lazy"></div>
     </div>
   </article>
   <article id="model-guide-ac" hidden>
@@ -1103,7 +1113,7 @@
     <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
     <div id="model-guide-cs" role="tabpanel" aria-labelledby="model-guide-cs-tab">
       <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho dàn lạnh">
-        <div class="ew-guide-image ew-guide-image--ac"><img src="assets/model-guide-danlanh-v2.png" alt="Dàn lạnh, vị trí tem Model Number và Serial Number, cùng ví dụ trên phiếu bảo hành" width="1920" height="1080" loading="lazy"></div>
+        <div class="ew-guide-image ew-guide-image--cs-v3"><img src="assets/model-guide-cs-v3.png" alt="Lưu ý nhập Model Number, Serial Number và nhận biết số sê-ri dàn lạnh CS" width="1920" height="1080" loading="lazy"></div>
       </div>
     </div>
     <div id="model-guide-cu" role="tabpanel" aria-labelledby="model-guide-cu-tab" hidden>
@@ -1122,9 +1132,10 @@
   </article>
   <article id="model-guide-lumix" hidden>
     <h2 id="model-guide-lumix-title">Hướng dẫn tìm Model/Serial cho máy ảnh Lumix</h2>
-    <p>Kiểm tra tem thông số ở mặt đáy thân máy ảnh. Mã Model thường bắt đầu bằng DMC- hoặc DC-; số Serial là dãy ký tự riêng của sản phẩm.</p>
-    <img src="assets/model-guide-lumix.webp" alt="Ví dụ trên máy ảnh Lumix DMC-LX100: mã Model được khoanh xanh, số Serial được khoanh đỏ ở mặt đáy thân máy" width="416" height="229" loading="lazy" style="display:block;width:100%;max-width:416px;height:auto;margin:0 auto;border-radius:10px">
-    <p style="margin-top:12px;text-align:center">Hình minh họa vị trí mã Model và số Serial trên máy ảnh Lumix.</p>
+    <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
+    <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho máy ảnh Lumix">
+      <div class="ew-guide-image ew-guide-image--lumix-v2"><img src="assets/model-guide-lumix-v2.png" alt="Hướng dẫn tìm Model Number và Serial Number trên tem ngoài hộp máy ảnh Lumix, cùng ví dụ và lưu ý" width="1920" height="1080" loading="lazy"></div>
+    </div>
   </article>
 </dialog>
 
