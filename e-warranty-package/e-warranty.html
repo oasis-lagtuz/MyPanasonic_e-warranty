@@ -749,12 +749,13 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
 #register .ew-register-stage{height:clamp(450px,48vw,545px);mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.82) 84%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.82) 84%,transparent 100%)}
 #register .ew-register-phone{top:var(--account-phone-top);transition:top 360ms ease,transform 720ms cubic-bezier(.22,.75,.25,1),opacity 380ms ease}
 #register .ew-register-carousel[data-active-step="0"] .ew-register-phone{top:var(--account-cta-top)}
-#register .ew-register-download{position:absolute;z-index:5;top:0;left:50%;transform:translateX(-50%);width:min(var(--account-cta-w),100%);margin:0;opacity:1;visibility:visible;transition:opacity 240ms ease,visibility 0s}
+#register .ew-register-download{position:absolute;z-index:5;top:-22px;left:50%;transform:translateX(-50%);width:min(var(--account-cta-w),100%);margin:0;opacity:1;visibility:visible;transition:opacity 240ms ease,visibility 0s}
 #register .ew-register-download.is-hidden{opacity:0;visibility:hidden;pointer-events:none;transition:opacity 180ms ease,visibility 0s 180ms}
 #register .ew-register-next{top:48%}
 @media(max-width:760px){
   #register .ew-register-copy{min-height:104px}
   #register .ew-register-stage-wrap{--account-cta-w:min(320px,90%);--account-phone-top:38px;--account-cta-top:88px}
+  #register .ew-register-download{top:-12px}
   #register .ew-register-stage{height:clamp(390px,112vw,475px)}
 }
 @media(prefers-reduced-motion:reduce){#register .ew-register-phone,#register .ew-register-download{transition:none}}
