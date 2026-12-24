@@ -688,6 +688,7 @@
 #register .ew-register-carousel{margin:28px auto 12px}
 #register .ew-register-copy{min-height:94px}
 #register .ew-register-download{margin:0 auto 8px}
+#register .ew-register-download[hidden]{display:none}
 #register .ew-register-cta{margin-top:18px}
 #activate-warranty .ew-activation-video-feature{margin-top:var(--ew-section-inner)}
 #activate-warranty .ew-activation-steps{gap:var(--ew-section-inner);margin-top:var(--ew-section-inner)}
@@ -785,6 +786,7 @@
   const root = document.querySelector('#register .ew-register-carousel');
   if (!root) return;
   const stage = root.querySelector('.ew-register-stage');
+  const download = root.querySelector('.ew-register-download');
   const nextButton = root.querySelector('[data-register-next]');
   const phones = [...root.querySelectorAll('[data-register-phone]')];
   const copies = [...root.querySelectorAll('[data-register-copy]')];
@@ -793,6 +795,7 @@
   let active = 0, swipe = null, ignoreClickUntil = 0;
   const wrap = i => (i + phones.length) % phones.length;
   function render() {
+    if (download) download.hidden = active !== 0;
     const previous = active - 1, next = active + 1;
     phones.forEach((phone, i) => {
       const slot = i === active ? 'center' : i === previous ? 'left' : i === next ? 'right' : 'hidden';
