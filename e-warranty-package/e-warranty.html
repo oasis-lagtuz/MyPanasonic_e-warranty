@@ -729,6 +729,18 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
 #register [data-register-phone="3"] .ew-step-phone>img{clip-path:polygon(62.407% 4.531%,26.111% 4.688%,19.907% 5.052%,16.852% 5.781%,13.796% 7.240%,12.222% 8.490%,11.019% 10.365%,10.556% 14.219%,10.648% 20.573%,10.185% 20.781%,10.185% 24.427%,10.741% 24.740%,10.741% 27.448%,10.278% 27.656%,10.278% 32.552%,10.370% 33.490%,10.833% 33.750%,10.833% 35.208%,10.370% 35.469%,10.370% 40.208%,10.463% 41.406%,10.926% 41.615%,11.019% 54.010%,10.093% 54.115%,9.444% 54.583%,9.444% 63.698%,9.630% 63.958%,10.463% 64.271%,11.019% 64.323%,11.111% 66.719%,11.204% 67.917%,11.389% 84.740%,11.574% 88.125%,12.222% 90.417%,12.963% 91.458%,14.444% 92.708%,15.648% 93.438%,17.870% 94.375%,21.389% 95.156%,26.852% 95.417%,34.444% 95.417%,71.944% 95.260%,78.611% 94.948%,80.463% 94.635%,82.407% 94.063%,85.185% 92.708%,86.759% 91.458%,87.963% 89.635%,88.426% 86.615%,87.870% 44.219%,87.870% 42.188%,88.333% 41.979%,88.333% 35.000%,88.241% 31.510%,87.778% 31.302%,87.407% 11.615%,86.944% 9.844%,86.389% 8.906%,85.000% 7.552%,82.963% 6.302%,80.185% 5.260%,78.426% 4.896%,73.056% 4.531%)}
 #app .ew-download-art img{clip-path:polygon(13.816% 21.560%,50.000% 21.560%,50.000% 13.333%,66.433% 13.333%,66.433% 21.560%,85.960% 21.560%,86.375% 22.270%,86.694% 23.688%,86.854% 25.532%,86.854% 74.468%,86.694% 76.454%,86.407% 77.730%,85.960% 78.440%,66.433% 78.440%,66.433% 86.383%,50.000% 86.383%,50.000% 78.440%,13.816% 78.440%,13.401% 77.730%,13.082% 76.454%,12.923% 74.468%,12.923% 25.532%,13.082% 23.688%,13.401% 22.270%)}
 #app .ew-download-art{filter:drop-shadow(0 3px 4px #15234424)}
+
+/* Product guide artwork: crop only the supplied canvas margins. */
+#model-guide-dialog .ew-guide-image--cs-v6{min-width:600px;aspect-ratio:1080 / 670}
+#model-guide-dialog .ew-guide-image--cs-v6 img{width:177.777778%;left:-38.888889%;top:-31.343284%}
+#model-guide-dialog .ew-guide-image--cu-v5{min-width:600px;aspect-ratio:1080 / 670}
+#model-guide-dialog .ew-guide-image--cu-v5 img{width:177.777778%;left:-38.888889%;top:-31.343284%}
+#model-guide-dialog .ew-guide-image--lumix-v4{min-width:600px;aspect-ratio:1080 / 670}
+#model-guide-dialog .ew-guide-image--lumix-v4 img{width:177.777778%;left:-38.888889%;top:-31.343284%}
+#model-guide-dialog .ew-guide-image--washer-v5{min-width:600px;aspect-ratio:1060 / 970}
+#model-guide-dialog .ew-guide-image--washer-v5 img{width:181.132075%;left:-40.566038%;top:-6.185567%}
+#model-guide-dialog .ew-guide-image--fridge-v5{min-width:600px;aspect-ratio:970 / 970}
+#model-guide-dialog .ew-guide-image--fridge-v5 img{width:197.938144%;left:-48.969072%;top:-5.670103%}
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
@@ -1248,7 +1260,7 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
     <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
     <p class="ew-product-guide-status ew-issue-image-status" role="status" hidden></p>
     <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho máy giặt">
-      <div class="ew-guide-image ew-guide-image--washer-v4"><img src="assets/model-guide-washer-v4.png?v=9539137a0c7d" alt="Hướng dẫn tìm Model Number và Serial Number trên tem thùng máy giặt và phiếu bảo hành" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
+      <div class="ew-guide-image ew-guide-image--washer-v5"><img src="assets/model-guide-washer-v5.png?v=347656bb148b" alt="Hướng dẫn tìm Model Number và Serial Number trên tem thùng máy giặt, mã QR trên thân máy và phiếu bảo hành" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
     </div>
   </article>
   <article id="model-guide-fridge" hidden>
@@ -1256,7 +1268,7 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
     <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
     <p class="ew-product-guide-status ew-issue-image-status" role="status" hidden></p>
     <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho tủ lạnh">
-      <div class="ew-guide-image ew-guide-image--fridge-v4"><img src="assets/model-guide-fridge-v4.png?v=7b6dbd448bbf" alt="Hướng dẫn tìm mã Model và Serial trên tem tủ lạnh, mã QR trong ngăn mát và phiếu bảo hành" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
+      <div class="ew-guide-image ew-guide-image--fridge-v5"><img src="assets/model-guide-fridge-v5.png?v=dce06ac089eb" alt="Hướng dẫn tìm mã Model và Serial trên tem tủ lạnh, mã QR trong ngăn mát và phiếu bảo hành" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
     </div>
   </article>
   <article id="model-guide-ac" hidden>
@@ -1270,13 +1282,13 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
     <div id="model-guide-cs" role="tabpanel" aria-labelledby="model-guide-cs-tab">
       <p class="ew-product-guide-status ew-issue-image-status" role="status" hidden></p>
       <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho dàn lạnh">
-        <div class="ew-guide-image ew-guide-image--ac ew-guide-image--cs-v5"><img src="assets/model-guide-cs-v5.jpg?v=e2b87aac4e53" alt="Hướng dẫn tìm Model Number và Serial Number trên tem dàn lạnh và phiếu bảo hành, cách nhận biết và lưu ý cho dàn lạnh CS" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
+        <div class="ew-guide-image ew-guide-image--cs-v6"><img src="assets/model-guide-cs-v6.png?v=786390021492" alt="Hướng dẫn tìm Model Number và Serial Number trên tem dàn lạnh và phiếu bảo hành, cách nhận biết và lưu ý cho dàn lạnh CS" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
       </div>
     </div>
     <div id="model-guide-cu" role="tabpanel" aria-labelledby="model-guide-cu-tab" hidden>
       <p class="ew-product-guide-status ew-issue-image-status" role="status" hidden></p>
       <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho dàn nóng">
-        <div class="ew-guide-image ew-guide-image--ac"><img src="assets/model-guide-dannong-v4.jpg?v=e611c5ce7fd7" alt="Dàn nóng, vị trí tem Model Number và Serial Number, cùng ví dụ trên phiếu bảo hành" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
+        <div class="ew-guide-image ew-guide-image--cu-v5"><img src="assets/model-guide-dannong-v5.png?v=d811d2e408b9" alt="Dàn nóng, vị trí tem Model Number và Serial Number, cùng ví dụ trên phiếu bảo hành" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
       </div>
     </div>
   </article>
@@ -1294,7 +1306,7 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
     <p class="ew-guide-scroll-note">Vuốt ngang để xem toàn bộ hình.</p>
     <p class="ew-product-guide-status ew-issue-image-status" role="status" hidden></p>
     <div class="ew-guide-image-view" tabindex="0" role="region" aria-label="Hình hướng dẫn cho máy ảnh Lumix">
-      <div class="ew-guide-image ew-guide-image--lumix-v3"><img src="assets/model-guide-lumix-v3.png?v=de1226a23087" alt="Hướng dẫn tìm Model Number và Serial Number trên tem ngoài hộp máy ảnh Lumix, cùng ví dụ và lưu ý" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
+      <div class="ew-guide-image ew-guide-image--lumix-v4"><img src="assets/model-guide-lumix-v4.png?v=d93200ff6f7e" alt="Hướng dẫn tìm Model Number và Serial Number trên tem ngoài hộp máy ảnh Lumix, cùng ví dụ và lưu ý" width="1920" height="1080" loading="eager" decoding="async" fetchpriority="low"></div>
     </div>
   </article>
 </dialog>
