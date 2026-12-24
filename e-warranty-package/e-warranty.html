@@ -633,6 +633,37 @@
 .ew-issue-dialog .ew-issue-popup-image--model img{width:160%;left:-30%;top:-29.411765%}
 .ew-issue-dialog .ew-issue-popup-image--receipt{aspect-ratio:1200 / 540}
 .ew-issue-dialog .ew-issue-popup-image--receipt img{width:160%;left:-30%;top:-50%}
+
+/* Product registration video feature */
+#activate-warranty{margin-top:0}
+#activate-warranty .ew-activation-video-feature{max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,3.6vw,48px);margin:34px auto 0;text-align:left}
+#activate-warranty .ew-activation-video-art{display:flex;align-items:center;justify-content:center;min-height:310px;padding:24px 34px 20px;border-radius:24px;background:linear-gradient(140deg,#e2effb,#c2def5)}
+#activate-warranty .ew-video-monitor{width:80%;max-width:400px;margin:auto;filter:drop-shadow(0 8px 9px #45647b26)}
+#activate-warranty .ew-video-monitor-body{border-radius:9px;overflow:hidden;background:#171717}
+#activate-warranty .ew-video-monitor-screen{position:relative;aspect-ratio:16/9;margin:9px 9px 0;overflow:hidden;background:#111}
+#activate-warranty .ew-video-monitor-screen img{display:block;width:100%;height:100%;object-fit:cover}
+#activate-warranty .ew-video-monitor-caption{position:absolute;top:0;left:0;right:0;background:linear-gradient(#000a,transparent);color:#fff;font-size:clamp(10px,1vw,13px);font-weight:500;padding:10px 10px 18px;line-height:1.3}
+#activate-warranty .ew-video-monitor-chin{height:clamp(24px,3.3vw,40px);margin-top:8px;background:linear-gradient(180deg,#babbbb,#c9caca)}
+#activate-warranty .ew-video-monitor-stand{height:clamp(22px,3.4vw,36px);width:32%;margin:auto;background:linear-gradient(180deg,#9a9b9c,#d4d5d5);clip-path:polygon(24% 0,76% 0,82% 86%,100% 100%,0 100%,18% 86%)}
+#activate-warranty .ew-video-monitor-base{height:4px;width:36%;margin:auto;background:#b6b7b8;border-radius:7px;box-shadow:0 3px 5px #30495e22}
+#activate-warranty .ew-activation-video-label{display:inline-block;color:#006fcf;background:#e0efff;font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px;line-height:1.35;text-transform:uppercase;margin-bottom:12px}
+#activate-warranty .ew-activation-video-copy h3{color:#101f43;font-size:clamp(24px,2.65vw,32px);line-height:1.25;letter-spacing:-.5px;margin:0 0 12px;text-wrap:balance}
+#activate-warranty .ew-activation-video-copy p{font-size:15px;line-height:1.7;color:#737d8c;margin:0 0 20px;max-width:450px}
+#activate-warranty .ew-activation-video-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+#activate-warranty .ew-activation-video-button{background:#0077df;border:0;border-radius:8px;color:white;padding:12px 17px;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+#activate-warranty .ew-activation-video-button:disabled{opacity:.70;cursor:not-allowed}
+#activate-warranty .ew-activation-video-actions a{font-size:13px;font-weight:600;color:#006bc5;text-decoration:none}
+#activate-warranty .ew-activation-video-actions a:hover{text-decoration:underline}
+#activate-warranty .ew-activation-video-copy .ew-product-video-status{font-size:12px;margin:8px 0 0}
+#activation-steps{scroll-margin-top:155px}
+#activate-warranty .ew-activation-pending-description{font-size:15px;line-height:1.7;color:#737d8c;margin:0 0 18px}
+@media(max-width:760px){
+ #activate-warranty .ew-activation-video-feature{grid-template-columns:1fr;gap:20px;margin-top:26px}
+ #activate-warranty .ew-activation-video-art{min-height:0;padding:24px 18px 18px}
+ #activate-warranty .ew-video-monitor{width:82%;max-width:330px}
+ #activate-warranty .ew-activation-video-copy h3{font-size:24px}
+}
+
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
@@ -774,16 +805,40 @@
   <span class="ew-button ew-white"><span>Tối ưu trải nghiệm <strong>cùng My Panasonic+</strong></span><span aria-hidden="true">→</span></span>
 </a>
 </div></section>
-<section id="videos" class="ew-section"><div class="page-width"><h2>Bắt đầu hành trình <em>chăm sóc sản phẩm</em></h2><div class="ew-videos"><article class="ew-video ew-video-youtube"><iframe class="ew-video-player" src="https://www.youtube.com/embed/APw-X07bSCo?rel=0&amp;playsinline=1" title="Hướng dẫn đăng ký tài khoản mới — My Panasonic+" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a class="ew-video-note ew-video-youtube-link" href="https://youtu.be/APw-X07bSCo?si=uv3-DcZ6qUPruFNJ" target="_blank" rel="noopener noreferrer">Xem trên YouTube <span aria-hidden="true">↗</span></a></article><article class="ew-video ew-video-pending" aria-labelledby="product-video-title"><div class="ew-video-poster"><img src="assets/2aOboR70UeDjSWhOjf6deUjg3isLgRojeBOubxWy.jpg" alt="Lưu thông tin bảo hành ở đâu? Hướng dẫn đăng ký sản phẩm Panasonic." width="1672" height="941" loading="lazy"><div class="ew-video-overlay"><span class="ew-video-channel-icon" aria-hidden="true">Panasonic</span><div><h3 id="product-video-title" title="Hướng dẫn đăng ký sản phẩm mới">Hướng dẫn đăng ký sản phẩm mới</h3><span class="ew-video-channel">Panasonic Vietnam</span></div></div></div><span class="ew-video-note">Video hướng dẫn sẽ được bổ sung</span></article></div>
+<section id="videos" class="ew-section"><div class="page-width">
 <section id="activate-warranty" class="ew-activation" aria-labelledby="activate-warranty-title">
-  <h2 id="activate-warranty-title">Hướng dẫn <em>kích hoạt bảo hành điện tử</em></h2>
-  <p class="ew-lead">Kích hoạt bảo hành điện tử để dễ dàng theo dõi thời hạn bảo hành, nhận thông báo trước khi hết hạn và chủ động sử dụng các dịch vụ chăm sóc sản phẩm chính hãng Panasonic.</p>
-  <ol class="ew-activation-steps" role="list">
+  <h2 id="activate-warranty-title">Hướng dẫn các bước <em>kích hoạt bảo hành trên ứng dụng</em></h2>
+  <p class="ew-lead">Xem video hoặc làm theo hướng dẫn từng bước bên dưới để đăng ký sản phẩm trên My Panasonic+.</p>
+  <div class="ew-activation-video-feature" aria-labelledby="product-video-title">
+    <div class="ew-activation-video-art">
+      <div class="ew-video-monitor">
+        <div class="ew-video-monitor-body">
+          <div class="ew-video-monitor-screen">
+            <img src="assets/2aOboR70UeDjSWhOjf6deUjg3isLgRojeBOubxWy.jpg" alt="Thumbnail video Hướng dẫn đăng ký sản phẩm mới trên My Panasonic+" width="1672" height="941" loading="lazy">
+            <span class="ew-video-monitor-caption">Hướng dẫn đăng ký sản phẩm mới</span>
+          </div>
+          <div class="ew-video-monitor-chin" aria-hidden="true"></div>
+        </div>
+        <div class="ew-video-monitor-stand" aria-hidden="true"></div><div class="ew-video-monitor-base" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="ew-activation-video-copy">
+      <span class="ew-activation-video-label">Xem video hướng dẫn</span>
+      <h3 id="product-video-title">Đăng ký sản phẩm dễ dàng qua video hướng dẫn</h3>
+      <p>Chi tiết cách đăng ký sản phẩm mới trên My Panasonic+ chỉ trong vài phút.</p>
+      <div class="ew-activation-video-actions">
+        <button class="ew-activation-video-button" type="button" disabled aria-describedby="ew-product-video-status"><span aria-hidden="true">▶</span> Xem video hướng dẫn</button>
+        <a href="#activation-steps">Hoặc làm theo các bước bên dưới <span aria-hidden="true">↓</span></a>
+      </div>
+      <p id="ew-product-video-status" class="ew-product-video-status">Video hướng dẫn sẽ được bổ sung.</p>
+    </div>
+  </div>
+  <ol id="activation-steps" class="ew-activation-steps" role="list">
     <li class="ew-activation-row">
       <div class="ew-activation-copy">
         <span class="ew-activation-step-label">Bước 01</span>
         <h3>Vào tính năng <em>Đăng ký sản phẩm</em></h3>
-        <p>Tại Trang chủ, chọn <strong>Đăng ký sản phẩm</strong> để bắt đầu.</p>
+        <p>Tại Trang chủ My Panasonic+, chọn Đăng ký sản phẩm, sau đó chọn Đăng ký sản phẩm mới để bắt đầu.</p>
       </div>
       <div class="ew-activation-gallery ew-activation-visual">
         <span class="ew-activation-phone"><span class="ew-activation-phone-display ew-activation-phone-display--gray"><span class="ew-activation-highlight ew-activation-highlight--home"><img src="assets/activation-home.png" alt="Trang chủ ứng dụng My Panasonic+ của Nguyen Minh A, có mục Đăng ký sản phẩm" width="1284" height="2778" loading="lazy"><span class="ew-activation-profile-name" aria-hidden="true">Nguyen Minh A</span><span class="ew-activation-profile-badge" aria-hidden="true"></span></span><span class="ew-activation-statusbar" aria-hidden="true"><span class="ew-activation-status-time"></span><span class="ew-activation-status-icons"></span></span></span></span>
@@ -794,7 +849,7 @@
       <div class="ew-activation-copy">
         <span class="ew-activation-step-label">Bước 02</span>
         <h3>Nhập <em>thông tin sản phẩm</em></h3>
-        <p>Nhập thông tin thiết bị theo hướng dẫn trên ứng dụng.</p>
+        <p>Điền Model Number, Serial Number và các thông tin sản phẩm theo hướng dẫn trên ứng dụng.</p>
         <a class="ew-activation-detail-link" href="#connect">Xem hướng dẫn tìm Model Number &amp; Serial Number <span aria-hidden="true">↓</span></a>
       </div>
       <div class="ew-activation-gallery ew-activation-visual ew-activation-visual--single">
@@ -813,7 +868,7 @@
       <div class="ew-activation-copy">
         <span class="ew-activation-step-label">Bước 03</span>
         <h3><em>Xác nhận</em> và <em>đăng ký</em> sản phẩm</h3>
-        <p>Điền thông tin chủ sở hữu, kiểm tra thông tin sản phẩm và bấm Đăng ký sản phẩm.</p>
+        <p>Hoàn tất thông tin chủ sở hữu, kiểm tra lại các thông tin đã nhập và chọn Đăng ký sản phẩm để gửi yêu cầu.</p>
       </div>
       <div class="ew-activation-gallery ew-activation-visual">
         <span class="ew-activation-phone">
@@ -829,7 +884,7 @@
       <div class="ew-activation-copy">
         <span class="ew-activation-step-label">Bước 04</span>
         <h3>Yêu cầu đã được <em>phê duyệt</em></h3>
-        <p>Sản phẩm đã được đăng ký thành công. Bạn có thể kiểm tra thông tin bảo hành trên ứng dụng My Panasonic+.</p>
+        <p>Khi yêu cầu được phê duyệt, bạn có thể xem thông tin sản phẩm và bảo hành đã đăng ký trên My Panasonic+.</p>
       </div>
       <div class="ew-activation-gallery ew-activation-visual">
         <span class="ew-activation-status-phone"><img src="assets/activation-approved-notice.png" alt="Thông báo sản phẩm đã được đăng ký thành công" width="1024" height="1536" loading="lazy"></span>
@@ -838,12 +893,11 @@
     </li>
   </ol>
   <div class="ew-activation-review" id="activation-review">
-    <p class="ew-activation-review-note"><strong>Lưu ý:</strong> Đối với các yêu cầu cần xét duyệt, thời gian chờ phê duyệt sau khi đăng ký là 1–2 ngày.</p>
     <div class="ew-activation-states">
       <article>
         <h3>Yêu cầu đang chờ phê duyệt</h3>
-        <div class="ew-activation-gallery ew-activation-visual">
-          <span class="ew-activation-status-phone"><img src="assets/activation-pending-notice.png" alt="Thông báo đăng ký bảo hành đang được xét duyệt" width="1024" height="1536" loading="lazy"></span>
+        <p class="ew-activation-pending-description">Một số yêu cầu cần được xét duyệt trong 1–2 ngày. Bạn có thể theo dõi trạng thái đăng ký trên ứng dụng My Panasonic+.</p>
+        <div class="ew-activation-gallery ew-activation-visual ew-activation-visual--single">
           <span class="ew-activation-status-phone"><img src="assets/activation-pending-status.png" alt="Thông tin sản phẩm có trạng thái bảo hành Pending" width="1024" height="1536" loading="lazy"></span>
         </div>
       </article>
