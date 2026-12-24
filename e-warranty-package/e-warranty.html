@@ -688,7 +688,7 @@
 #register .ew-register-carousel{margin:28px auto 12px}
 #register .ew-register-copy{min-height:94px}
 #register .ew-register-download{margin:0 auto 8px}
-#register .ew-register-download[hidden]{display:none}
+#register .ew-register-download.is-hidden{visibility:hidden;pointer-events:none}
 #register .ew-register-cta{margin-top:18px}
 #activate-warranty .ew-activation-video-feature{margin-top:var(--ew-section-inner)}
 #activate-warranty .ew-activation-steps{gap:var(--ew-section-inner);margin-top:var(--ew-section-inner)}
@@ -795,7 +795,13 @@
   let active = 0, swipe = null, ignoreClickUntil = 0;
   const wrap = i => (i + phones.length) % phones.length;
   function render() {
-    if (download) download.hidden = active !== 0;
+    // Keep the CTA slot in the layout so all four slides share the same geometry.
+    if (download) {
+      const hideDownload = active !== 0;
+      download.classList.toggle('is-hidden', hideDownload);
+      download.inert = hideDownload;
+      download.setAttribute('aria-hidden', String(hideDownload));
+    }
     const previous = active - 1, next = active + 1;
     phones.forEach((phone, i) => {
       const slot = i === active ? 'center' : i === previous ? 'left' : i === next ? 'right' : 'hidden';
