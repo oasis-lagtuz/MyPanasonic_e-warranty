@@ -741,6 +741,23 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
 #model-guide-dialog .ew-guide-image--washer-v5 img{width:181.132075%;left:-40.566038%;top:-6.185567%}
 #model-guide-dialog .ew-guide-image--fridge-v5{min-width:600px;aspect-ratio:970 / 970}
 #model-guide-dialog .ew-guide-image--fridge-v5 img{width:197.938144%;left:-48.969072%;top:-5.670103%}
+
+/* Account carousel: all four source images retain the same phone scale.
+   Step 1's own CTA sits in the fixed stage, not in an extra layout row. */
+#register .ew-register-copy{min-height:86px}
+#register .ew-register-stage-wrap{--account-cta-w:clamp(300px,35vw,365px);--account-cta-top:100px;--account-phone-top:48px}
+#register .ew-register-stage{height:clamp(450px,48vw,545px);mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.82) 84%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.82) 84%,transparent 100%)}
+#register .ew-register-phone{top:var(--account-phone-top);transition:top 360ms ease,transform 720ms cubic-bezier(.22,.75,.25,1),opacity 380ms ease}
+#register .ew-register-carousel[data-active-step="0"] .ew-register-phone{top:var(--account-cta-top)}
+#register .ew-register-download{position:absolute;z-index:5;top:0;left:50%;transform:translateX(-50%);width:min(var(--account-cta-w),100%);margin:0;opacity:1;visibility:visible;transition:opacity 240ms ease,visibility 0s}
+#register .ew-register-download.is-hidden{opacity:0;visibility:hidden;pointer-events:none;transition:opacity 180ms ease,visibility 0s 180ms}
+#register .ew-register-next{top:48%}
+@media(max-width:760px){
+  #register .ew-register-copy{min-height:104px}
+  #register .ew-register-stage-wrap{--account-cta-w:min(320px,90%);--account-phone-top:38px;--account-cta-top:88px}
+  #register .ew-register-stage{height:clamp(390px,112vw,475px)}
+}
+@media(prefers-reduced-motion:reduce){#register .ew-register-phone,#register .ew-register-download{transition:none}}
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
@@ -768,7 +785,7 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
 <section id="intro" class="ew-section ew-intro"><div class="page-width"><h1>Ba lý do khiến nhiều khách hàng<br><em>chuyển sang bảo hành điện tử</em></h1><p class="ew-lead">Không cần giữ giấy bảo hành — mọi thông tin được lưu trên ứng dụng để bạn dễ quản lý hơn.</p><div class="ew-benefits"><article class="ew-benefit"><span class="ew-number">1</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 28H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h13l7 7v5M19 3v5a2 2 0 0 0 2 2h5M8 13h9M8 18h5M8 23h3"/><circle cx="24" cy="24" r="7"/><path d="m19 19 10 10"/></svg></div><h3>Dễ dàng quản lý</h3><p>Không còn phải lưu giữ giấy bảo hành. Mọi thông tin bảo hành và tình trạng sản phẩm đều có thể tra cứu ngay trên ứng dụng.</p></article><article class="ew-benefit"><span class="ew-number">2</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 27H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h19a3 3 0 0 1 3 3v7M9 2v7M22 2v7M3 12h25M8 18h6M8 23h3"/><circle cx="24" cy="24" r="7"/><path d="m20.5 24 2.5 2.5 4.5-5"/></svg></div><h3>Chủ động chăm sóc sản phẩm<br>với dịch vụ chính hãng</h3><p>Đặt lịch vệ sinh, bảo dưỡng hoặc sửa chữa trực tiếp trên ứng dụng với đội ngũ kỹ thuật Panasonic.</p></article><article class="ew-benefit"><span class="ew-number">3</span><div class="ew-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="12" r="9"/><path d="m16 7 1.5 3.2 3.5.5-2.5 2.5.6 3.5-3.1-1.7-3.1 1.7.6-3.5-2.5-2.5 3.5-.5L16 7ZM10 19l-3 11 6-3 3 3 3-11M22 19l3 11-6-3"/></svg></div><h3>Nâng hạng thành viên,<br>mở rộng đặc quyền</h3><p>Mở khóa các quyền lợi chăm sóc sản phẩm đặc biệt, từ Vệ sinh bảo dưỡng đến Bảo hành mở rộng khi đạt hạng Platinum hoặc Diamond.</p></article></div></div></section><section id="register" class="ew-register"><div class="page-width">
 <h2><em>Tạo tài khoản</em> để bắt đầu</h2>
 <p class="ew-lead ew-register-lead">Tải My Panasonic+, đăng nhập hoặc tạo tài khoản để bắt đầu khám phá các tính năng.</p>
-<div class="ew-register-carousel" role="region" aria-roledescription="bộ trình chiếu" aria-label="Các bước tạo tài khoản My Panasonic+">
+<div class="ew-register-carousel" data-active-step="0" role="region" aria-roledescription="bộ trình chiếu" aria-label="Các bước tạo tài khoản My Panasonic+">
   <div class="ew-register-copy" aria-live="polite" aria-atomic="true">
       <div class="ew-register-step-copy is-active" data-register-copy="0" aria-hidden="false">
         <span class="ew-register-step-label">Bước 01</span>
@@ -787,10 +804,10 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
         <h3>Tài khoản đã sẵn sàng,<br>khám phá các tính năng ngay!</h3>
       </div>
   </div>
+  <div class="ew-register-stage-wrap">
   <div class="ew-download ew-register-download" role="group" aria-label="Tải ứng dụng My Panasonic+">
     <div class="ew-download-art"><img src="assets/account-guide-step-1.png?v=be413f246a23" alt="My Panasonic+, quét mã QR hoặc tải trên App Store và Google Play" width="1080" height="1920" loading="eager"><a class="ew-download-link ew-download-link--qr" href="https://mypanasonic.org/46kzoRT?r=qr" target="_blank" rel="noopener" aria-label="Mở trang tải My Panasonic+"></a><a class="ew-download-link ew-download-link--ios" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"></a><a class="ew-download-link ew-download-link--android" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"></a></div>
   </div>
-  <div class="ew-register-stage-wrap">
   <div class="ew-register-stage" aria-label="Màn hình hướng dẫn tạo tài khoản">
       <button class="ew-register-phone" type="button" data-register-phone="0" data-slot="center" aria-label="Phóng to màn hình: Tải ứng dụng trên App Store hoặc Google Play"><span class="ew-step-phone ew-step-phone--account-download"><img src="assets/account-guide-step-1.png?v=be413f246a23" alt="Màn hình tải My Panasonic+ trên App Store" width="1080" height="1920" loading="eager"></span></button>
 
@@ -820,7 +837,8 @@ html,body,#top,.site-header,.footer{background-color:var(--page-background)}
   let active = 0, swipe = null, ignoreClickUntil = 0;
   const wrap = i => (i + phones.length) % phones.length;
   function render() {
-    // Keep the CTA slot in the layout so all four slides share the same geometry.
+    // The CTA overlays the common fixed-height stage; it never reserves an empty row.
+    root.dataset.activeStep = String(active);
     if (download) {
       const hideDownload = active !== 0;
       download.classList.toggle('is-hidden', hideDownload);
