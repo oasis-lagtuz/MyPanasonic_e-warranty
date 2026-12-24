@@ -272,16 +272,16 @@
 .ew-step-phone--complete>img{width:124.88%;height:101.32%;left:-12.44%;top:-.66%}
 #register .ew-step-phone--account{aspect-ratio:864/1755;border-radius:15% / 7%}
 #register .ew-step-phone--account>img{width:125%;height:auto;left:-11.342593%;top:-4.786325%}
-#register .ew-register-phone[data-register-phone="0"]{width:calc(var(--phone-w) * 1.12)}
-#register .ew-step-phone--account-download{aspect-ratio:1080/1920;border-radius:0;overflow:visible}
-#register .ew-step-phone--account-download>img{width:100%;height:auto;left:0;top:0;clip-path:url(#ew-account-step-one-clip)}
-#register .ew-register-step-one-links{position:absolute;display:none;top:12px;left:50%;width:calc(var(--phone-w) * 1.12);aspect-ratio:1080/1920;transform:translateX(-50%);z-index:4;pointer-events:none}
-#register .ew-register-phone[data-register-phone="0"][data-slot="center"] + .ew-register-step-one-links{display:block}
-#register .ew-register-step-one-links a{pointer-events:auto}
-#register .ew-register-step-one-links .ew-download-link--qr{left:50.185185%;top:2.239583%;width:20.370370%;height:11.458333%}
-#register .ew-register-step-one-links .ew-download-link--ios{left:73.240741%;top:4.895833%;width:14.814815%;height:2.708333%}
-#register .ew-register-step-one-links .ew-download-link--android{left:73.240741%;top:8.281250%;width:14.814815%;height:2.604167%}
-#register .ew-register-step-one-links a:focus-visible{outline:2px solid #1685ef;outline-offset:1px}
+#register .ew-step-phone--account-download{aspect-ratio:810/1610;border-radius:15% / 7%}
+#register .ew-step-phone--account-download>img{width:133.333333%;height:auto;left:-16.666667%;top:-19.254658%}
+#register .ew-register-download{width:min(480px,100%);aspect-ratio:1016/285;margin:-12px auto 4px}
+#register .ew-register-download .ew-download-art{top:-3.508772%;left:-3.149606%;width:106.299213%;filter:drop-shadow(0 4px 6px rgba(26,38,58,.17))}
+#register .ew-register-download .ew-download-art img{clip-path:polygon(7.59259% 2.96875%,50.18519% 2.96875%,50.18519% 2.23958%,70.55556% 2.23958%,70.55556% 2.96875%,91.11111% 2.96875%,91.85185% 3.07292%,92.40741% 3.38542%,92.68519% 3.85417%,92.68519% 12.08333%,92.40741% 12.50000%,91.85185% 12.81250%,91.11111% 12.91667%,70.55556% 12.91667%,70.55556% 13.69792%,50.18519% 13.69792%,50.18519% 12.91667%,7.59259% 12.91667%,6.85185% 12.81250%,6.38889% 12.50000%,6.20370% 12.08333%,6.20370% 3.85417%,6.38889% 3.43750%,6.85185% 3.12500%)}
+#register .ew-register-download .ew-download-link--qr{left:50.185185%;top:2.239583%;width:20.370370%;height:11.458333%}
+#register .ew-register-download .ew-download-link--ios{left:73.240741%;top:4.895833%;width:14.814815%;height:2.708333%}
+#register .ew-register-download .ew-download-link--android{left:73.240741%;top:8.281250%;width:14.814815%;height:2.604167%}
+#register .ew-register-download a:focus-visible{outline:2px solid #1685ef;outline-offset:1px}
+@media(max-width:760px){#register .ew-register-download{margin:-4px auto 4px}}
 .ew-step-preview:focus-visible,.ew-mockup-close:focus-visible{outline:3px solid #1685ef;outline-offset:4px}
 .ew-step-description{margin:14px auto 0}
 .ew-step-label{display:block;margin-bottom:4px;font-size:13px;line-height:1.4}
@@ -678,11 +678,13 @@
         <h3>Tài khoản đã sẵn sàng, khám phá các tính năng ngay!</h3>
       </div>
   </div>
-  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><defs><clipPath id="ew-account-step-one-clip" clipPathUnits="objectBoundingBox"><path transform="scale(0.000925925926 0.000520833333)" d="M82 57H542V43H762V57H984Q1001 57 1001 74V232Q1001 248 984 248H762V263H542V248H82Q67 248 67 232V74Q67 57 82 57Z"/><path transform="scale(0.000925925926 0.000520833333)" d="M310 309H773Q942 309 942 491V1740Q942 1914 773 1914H310Q141 1914 141 1740V491Q141 309 310 309Z"/></clipPath></defs></svg>
+  <div class="ew-download ew-register-download" role="group" aria-label="Tải ứng dụng My Panasonic+">
+    <div class="ew-download-art"><img src="assets/account-guide-step-1.png?v=be413f246a23" alt="My Panasonic+, quét mã QR hoặc tải trên App Store và Google Play" width="1080" height="1920" loading="eager"><a class="ew-download-link ew-download-link--qr" href="https://mypanasonic.org/46kzoRT?r=qr" target="_blank" rel="noopener" aria-label="Mở trang tải My Panasonic+"></a><a class="ew-download-link ew-download-link--ios" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"></a><a class="ew-download-link ew-download-link--android" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"></a></div>
+  </div>
   <div class="ew-register-stage-wrap">
   <div class="ew-register-stage" aria-label="Màn hình hướng dẫn tạo tài khoản">
-      <button class="ew-register-phone" type="button" data-register-phone="0" data-slot="center" aria-label="Phóng to màn hình: Tải ứng dụng trên App Store hoặc Google Play"><span class="ew-step-phone ew-step-phone--account-download"><img src="assets/account-guide-step-1.png?v=be413f246a23" alt="Màn hình tải My Panasonic+ trên App Store cùng mã QR và nút tải ứng dụng" width="1080" height="1920" loading="eager"></span></button>
-      <div class="ew-register-step-one-links" role="group" aria-label="Tải ứng dụng My Panasonic+"><a class="ew-download-link ew-download-link--qr" href="https://mypanasonic.org/46kzoRT?r=qr" target="_blank" rel="noopener" aria-label="Mở trang tải My Panasonic+"></a><a class="ew-download-link ew-download-link--ios" href="https://apps.apple.com/vn/search?term=My%20Panasonic%2B" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên App Store"></a><a class="ew-download-link ew-download-link--android" href="https://play.google.com/store/search?q=My%20Panasonic%2B&amp;c=apps" target="_blank" rel="noopener" aria-label="Tìm My Panasonic+ trên Google Play"></a></div>
+      <button class="ew-register-phone" type="button" data-register-phone="0" data-slot="center" aria-label="Phóng to màn hình: Tải ứng dụng trên App Store hoặc Google Play"><span class="ew-step-phone ew-step-phone--account-download"><img src="assets/account-guide-step-1.png?v=be413f246a23" alt="Màn hình tải My Panasonic+ trên App Store" width="1080" height="1920" loading="eager"></span></button>
+
       <button class="ew-register-phone" type="button" data-register-phone="1" data-slot="right" aria-label="Xem bước 2: Đăng nhập hoặc Tạo tài khoản với số điện thoại hoặc email"><span class="ew-step-phone ew-step-phone--account"><img src="assets/account-guide-step-2.png?v=19be30343e14" alt="Màn hình đăng nhập hoặc tạo tài khoản My Panasonic+ bằng số điện thoại hoặc email" width="1080" height="1920" loading="eager"></span></button>
       <button class="ew-register-phone" type="button" data-register-phone="2" data-slot="hidden" aria-hidden="true" tabindex="-1" aria-label="Xem bước 3: Cập nhật đầy đủ các thông tin để bắt đầu sử dụng các tính năng"><span class="ew-step-phone ew-step-phone--account"><img src="assets/account-guide-step-3.png?v=5b1f77f97a01" alt="Thông báo bổ sung số điện thoại, email và địa chỉ vào hồ sơ" width="1080" height="1920" loading="eager"></span></button>
       <button class="ew-register-phone" type="button" data-register-phone="3" data-slot="hidden" aria-hidden="true" tabindex="-1" aria-label="Xem bước 4: Tài khoản đã sẵn sàng, khám phá các tính năng ngay!"><span class="ew-step-phone ew-step-phone--account"><img src="assets/account-guide-step-4.png?v=f5818bedf235" alt="Trang chủ My Panasonic+ khi tài khoản đã sẵn sàng" width="1080" height="1920" loading="eager"></span></button>
