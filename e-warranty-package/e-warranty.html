@@ -664,6 +664,57 @@
  #activate-warranty .ew-activation-video-copy h3{font-size:24px}
 }
 
+
+/* Page rhythm: shared responsive spacing, scoped to the e-warranty sections. */
+#top{
+  --ew-section-half:clamp(24px,3vw,40px);
+  --ew-section-inner:clamp(28px,3vw,40px);
+  --ew-section-break:clamp(48px,5vw,64px);
+  --ew-card-gap:clamp(12px,1.5vw,20px);
+}
+#intro.ew-section{padding:clamp(40px,4.5vw,64px) 0 var(--ew-section-half)}
+#register.ew-register,
+#videos.ew-section,
+#warranty-troubleshooting.ew-section,
+#faq.ew-section{padding:var(--ew-section-half) 0}
+#faq.ew-section{padding-bottom:clamp(40px,4.5vw,64px)}
+#intro .ew-lead,
+#activate-warranty > .ew-lead,
+.ew-connect-heading .ew-lead,
+#warranty-troubleshooting .ew-lead{margin-bottom:0}
+#intro .ew-benefits{margin-top:48px;column-gap:var(--ew-card-gap)}
+#intro .ew-benefit{min-height:355px;padding-block:42px 28px}
+#intro .ew-benefit > .ew-icon{margin-bottom:20px}
+#register .ew-register-carousel{margin:28px auto 12px}
+#register .ew-register-copy{min-height:94px}
+#register .ew-register-download{margin:0 auto 8px}
+#register .ew-register-cta{margin-top:18px}
+#activate-warranty .ew-activation-video-feature{margin-top:var(--ew-section-inner)}
+#activate-warranty .ew-activation-steps{gap:var(--ew-section-inner);margin-top:var(--ew-section-inner)}
+#activate-warranty .ew-activation-review{margin-top:var(--ew-section-inner)}
+#activate-warranty .ew-activation-pending-description{margin-bottom:20px}
+.ew-connect-heading{margin-top:var(--ew-section-break)}
+#connect{margin-top:32px;gap:var(--ew-card-gap)}
+#connect + .ew-register-note{margin-top:36px}
+#warranty-troubleshooting .ew-issues{padding-top:48px;column-gap:var(--ew-card-gap)}
+#faq .ew-faq{margin:0 0 32px}
+@media(min-width:761px) and (max-width:899px){
+  #intro .ew-benefits > .ew-benefit:last-child{width:calc((100% - var(--ew-card-gap)) / 2)}
+}
+@media(max-width:760px){
+  #intro .ew-benefits{margin-top:40px;row-gap:38px}
+  #intro .ew-benefit{min-height:0;padding-block:36px 24px}
+  #register .ew-register-carousel{margin:24px auto 10px}
+  #register .ew-register-copy{min-height:100px}
+  #register .ew-register-download{margin:0 auto 4px}
+  #register .ew-register-cta{margin-top:16px}
+  #activate-warranty .ew-activation-steps{gap:32px}
+  #connect{margin-top:24px;row-gap:16px}
+  #connect + .ew-register-note{margin-top:28px}
+  #warranty-troubleshooting .ew-issues{padding-top:40px;row-gap:38px}
+  #faq .ew-faq{margin-bottom:24px}
+  #faq .ew-faq-grid{gap:12px}
+}
 </style></head><body><header class="site-header">
       <div class="topline">
         <span>Panasonic Vietnam</span>
